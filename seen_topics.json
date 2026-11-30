@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "title": "The Riemann Hypothesis proof gets a computer-checked verification",
-    "summary": "Previously covered on 2026-11-21: mathematician Levent Alpöge posted a claimed proof of the Generalized Riemann Hypothesis, a century-old question about prime numbers.",
-    "source_urls": [
-      "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Two AI providers disclose incidents with customer prompts",
-    "summary": "OpenRouter, a service that routes AI requests to many model providers, published a post on data processing incidents at those providers, and Together.",
-    "source_urls": [
-      "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "title": "A pill for pancreatic cancer is called the biggest breakthrough in decades",
-    "summary": "The Guardian reports that daraxonrasib, a pill to treat pancreatic cancer, is being hailed as the biggest advance against the disease in decades.",
-    "source_urls": [
-      "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Git fixes six security flaws — update your tools",
-    "summary": "Git, the version-control system behind almost all software projects, released updates for six security vulnerabilities.",
-    "source_urls": [
-      "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Pandex gives AI agents direct access to official European law",
-    "summary": "Pandex is a new service that lets AI agents look up official European legal texts through MCP, a standard way of connecting AI tools to outside data.",
-    "source_urls": [
-      "https://www.pandex.io"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "title": "LLMs can read and write programs straight from a hex dump",
-    "summary": "A blog post shows large language models reading and writing executable files byte by byte from a hex dump — the raw numbers a computer actually runs — without any source code or programming language in between.",
-    "source_urls": [
-      "https://sgiannopoulos.github.io/blog/machine-code-programming/"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Inkling 2 Mini squeezed into 5.4 GB of memory",
-    "summary": "Previously covered on 2026-11-21: Thinking Machines released Inkling 2 Mini, an open model built to run locally.",
-    "source_urls": [
-      "https://github.com/ShinMegamiBoson/lookatmyquant"
-    ]
-  },
-  {
     "date": "2026-11-23",
     "title": "llama.cpp hits version 1.0, a milestone for AI that runs on your own computer",
     "summary": "llama.",
@@ -437,6 +381,62 @@
     "summary": "GitHub published a method for assessing a legacy application, picking one bounded modernization step at a time, and packaging that method as a GitHub Copilot agent skill so the AI assistant can repeat it.",
     "source_urls": [
       "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "New York bans AI chatbot toys for five years",
+    "summary": "New York Governor Kathy Hochul has signed a five-year ban on toys with built-in AI chatbots, announced as the holiday shopping season gets under way.",
+    "source_urls": [
+      "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Nearly 2 billion logins found in an open database",
+    "summary": "Researchers at ExpressVPN found a publicly accessible database holding close to 2 billion usernames and passwords.",
+    "source_urls": [
+      "https://www.expressvpn.com/research/2billion-credentials-exposed"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Federal cases trace $974 million in Nvidia chips to China",
+    "summary": "Four US federal cases follow how about $974 million worth of Nvidia AI chips and servers allegedly made their way to China despite export limits.",
+    "source_urls": [
+      "https://ailately.com/articles/chip-smuggling-route-to-china"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "A hobbyist and Claude find a possible dwarf planet",
+    "summary": "Joshua Wolk describes how he worked with Claude to sift astronomy data and spot a candidate dwarf planet.",
+    "source_urls": [
+      "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Cloudflare tracks how much of the web uses quantum-proof encryption",
+    "summary": "Cloudflare Radar now shows how widely post-quantum encryption is used — protection designed to hold up even against future quantum computers.",
+    "source_urls": [
+      "https://radar.cloudflare.com/post-quantum"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "AI text generation up to 7.5x faster, with identical output",
+    "summary": "A new research paper describes a method that makes language models produce text up to 7.",
+    "source_urls": [
+      "https://arxiv.org/abs/2611.33896"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "GitHub rebuilds its Git storage so thousands of agents can push at once",
+    "summary": "GitHub explained its new Git storage architecture, designed so thousands of AI agents can push changes to a single repository at the same time.",
+    "source_urls": [
+      "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/"
     ]
   }
 ]
