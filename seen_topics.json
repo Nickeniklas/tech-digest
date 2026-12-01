@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "title": "llama.cpp hits version 1.0, a milestone for AI that runs on your own computer",
-    "summary": "llama.",
-    "source_urls": [
-      "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Rumble-2-Flash: a tiny open speech model for 40+ languages",
-    "summary": "Hugging Face introduced Rumble-2-Flash, an open speech model that handles more than 40 languages.",
-    "source_urls": [
-      "https://huggingface.co/blog/rumble-2-flash"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "title": "GitHub had four times as many outages in October as in September",
-    "summary": "GitHub's monthly availability report counts eight incidents that degraded its services in October, up from two in September.",
-    "source_urls": [
-      "https://github.blog/news-insights/company-news/github-availability-report-october-2026/"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "title": "GL.iNet issues a security notice for its routers",
-    "summary": "GL.",
-    "source_urls": [
-      "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "title": "A beginner's guide to running AI on your own machine",
-    "summary": "A new step-by-step guide walks newcomers through running local AI with Inkling, Qwen and Unsloth, three widely used open models and tools.",
-    "source_urls": [
-      "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Agent skills: write the instructions once, use them with any AI agent",
-    "summary": "GitHub published a practical guide to agent skills — files that capture a repeatable piece of work, such as a release checklist or a review routine, so an AI coding agent can follow it.",
-    "source_urls": [
-      "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
-    ]
-  },
-  {
     "date": "2026-11-24",
     "title": "Claude gets a zero data retention option for enterprises, now in beta",
     "summary": "Anthropic has put zero data retention with Enterprise Frontier Safeguards into beta.",
@@ -437,6 +389,62 @@
     "summary": "GitHub explained its new Git storage architecture, designed so thousands of AI agents can push changes to a single repository at the same time.",
     "source_urls": [
       "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Anthropic paper probes 'quantum-proof' encryption; experts say it still holds",
+    "summary": "A paper in Anthropic's public formal-math repository describes new quantum algorithms aimed at lattices, the mathematical structures most next-generation 'quantum-proof' encryption is built on.",
+    "source_urls": [
+      "https://blog.cloudflare.com/pq-is-still-safe/"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "DoorDash cut its AI search costs by 98%",
+    "summary": "DoorDash says it reduced what it spends on language-model-powered search by 98% without losing accuracy.",
+    "source_urls": [
+      "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "IBM releases small open models that turn any page into structured documents",
+    "summary": "IBM's Docling team released Granite Docling V2, two compact, open models that convert a page into a complete, structured document — keeping tables, formulas, lists, pictures and reading order intact.",
+    "source_urls": [
+      "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Claude Mythos 5.2 comes to US government cloud for cyber defenders",
+    "summary": "Anthropic says US public-sector security teams can now use Claude Mythos 5.",
+    "source_urls": [
+      "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "More open-source projects now take security reports privately",
+    "summary": "GitHub says more repositories are opening a private channel for vulnerability reports, and researchers are using it at record scale.",
+    "source_urls": [
+      "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Olmicro: five fully open small language models",
+    "summary": "AllenAI released Olmicro, a suite of five fully open base language models ranging from 275 million to 2.",
+    "source_urls": [
+      "https://huggingface.co/blog/allenai/olmicro"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Inside GitHub Copilot's multi-agent code review",
+    "summary": "GitHub explained how Copilot code review combines several independent AI reviewers on the same change, rather than relying on a single pass.",
+    "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
     ]
   }
 ]
