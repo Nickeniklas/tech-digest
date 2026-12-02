@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "title": "Claude gets a zero data retention option for enterprises, now in beta",
-    "summary": "Anthropic has put zero data retention with Enterprise Frontier Safeguards into beta.",
-    "source_urls": [
-      "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "title": "Kagi launches a paid email service in public beta",
-    "summary": "Kagi, the company behind the ad-free, subscription search engine, has opened Kagi Mail to the public as a beta.",
-    "source_urls": [
-      "https://blog.kagi.com/kagi-mail-public-beta"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "title": "Stalwart now works as a drop-in replacement for Microsoft Exchange",
-    "summary": "Stalwart, an open-source mail server, says it can now stand in directly for Microsoft Exchange, the system many organisations run their email and calendars on.",
-    "source_urls": [
-      "https://stalw.art/blog/microsoft-exchange-replacement/"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "title": "Ladybird, a web browser built from scratch, reaches alpha",
-    "summary": "Ladybird, an independent browser that doesn't reuse Chrome's or Firefox's engine, is now in alpha — an early version for testing.",
-    "source_urls": [
-      "https://ladybird.org/posts/alpha/"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "title": "A 27-billion-parameter AI model shrunk into a 10 GB file",
-    "summary": "Nari Labs released NariQ, a compressed version of the open Qwen3.",
-    "source_urls": [
-      "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "title": "How to build an evaluation that keeps up with AI agents",
-    "summary": "Hugging Face published a guide to building and maintaining agentic evaluations — tests that give an AI agent tasks, check its answers or actions, and produce a score.",
-    "source_urls": [
-      "https://huggingface.co/blog/agentic-evals"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "title": "RoboTrack: teaching robots to keep their eye on the object",
-    "summary": "AllenAI introduced RoboTrack, a point-tracking system for real-world robotic manipulation.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/robotrack"
-    ]
-  },
-  {
     "date": "2026-11-25",
     "title": "A paper claims matrix multiplication can be done far faster than anyone had shown",
     "summary": "A preprint posted in OpenAI's public math repository claims that multiplying two large grids of numbers (matrices) can be done in roughly n^2.",
@@ -445,6 +389,62 @@
     "summary": "GitHub explained how Copilot code review combines several independent AI reviewers on the same change, rather than relying on a single pass.",
     "source_urls": [
       "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Amazon releases Ergo, an open AI model built to be fast and cheap",
+    "summary": "Amazon has launched Amazon Ergo, an open-weights AI model — meaning the model itself is published so companies can download it and run it on their own systems.",
+    "source_urls": [
+      "https://www.aboutamazon.com/amazon-ergo"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "DR Tulu 2: an open AI research assistant anyone can inspect",
+    "summary": "AllenAI released DR Tulu 2, a 'deep research' agent — the kind of AI that searches many sources and writes up a report for you.",
+    "source_urls": [
+      "https://huggingface.co/blog/allenai/dr-tulu2"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Google DeepMind's CellGemma predicts how cells respond, to speed up cancer research",
+    "summary": "Google DeepMind introduced CellGemma, an AI model that predicts how cells will respond, aimed at helping cancer researchers decide which experiments are worth running.",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Why taking a break can make your AI bill bigger",
+    "summary": "A cost analysis compares how long Claude and GPT keep a conversation's earlier text 'cached' — stored so it is cheaper to reuse.",
+    "source_urls": [
+      "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Diagrams drawn with code beat AI-generated pictures for explaining things",
+    "summary": "Simon Willison argues that asking an AI to draw an illustration by writing code produces more useful results than asking an image model for a picture.",
+    "source_urls": [
+      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "IBM improves an AI agent without changing the model",
+    "summary": "IBM Research tested CUGA, its open-source agent, on the VAKRA benchmark using the GPT-OSS-120B model.",
+    "source_urls": [
+      "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Ty 1.0: a fast type checker for Python reaches its first stable release",
+    "summary": "Astral, the team behind popular Python tools, released Ty 1.",
+    "source_urls": [
+      "https://astral.sh/blog/ty-1.0"
     ]
   }
 ]
