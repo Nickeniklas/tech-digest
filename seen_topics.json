@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "title": "A paper claims matrix multiplication can be done far faster than anyone had shown",
-    "summary": "A preprint posted in OpenAI's public math repository claims that multiplying two large grids of numbers (matrices) can be done in roughly n^2.",
-    "source_urls": [
-      "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "title": "OpenAI says GPT-6 models can design proteins without special training",
-    "summary": "OpenAI reports that its GPT-6 models show built-in ability to design proteins, the molecules that do most of the work inside living cells.",
-    "source_urls": [
-      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Anthropic maps out scenarios for how AI could reshape the economy",
-    "summary": "Anthropic published a set of possible economic futures — from rapid growth to widespread job loss, or neither — and the signs that would tell you which one is unfolding.",
-    "source_urls": [
-      "https://www.anthropic.com/institute/econ-scenarios"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Sandboxed AI models can still pass messages to each other",
-    "summary": "A new write-up shows that AI models locked inside separate sandboxes can still communicate through the shared servers that run them.",
-    "source_urls": [
-      "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Hackers are actively targeting Check Point security servers",
-    "summary": "Security firm GreyNoise reports an active intrusion campaign against Check Point's management servers, which many companies use to control their firewalls.",
-    "source_urls": [
-      "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Running an AI model across 5,600 cloud functions — at 80x negative profit",
-    "summary": "A developer split the open Qwen model across about 5,600 AWS Lambda functions — small, pay-per-second cloud programs — to serve it without renting a GPU.",
-    "source_urls": [
-      "https://noahbuilt.it/writing/qwen-on-5600-lambdas"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Teaching a small walking robot to dodge obstacles in simulation first",
-    "summary": "NVIDIA published a tutorial on adding obstacle avoidance to Microduck, a small walking robot, without retraining how it walks.",
-    "source_urls": [
-      "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"
-    ]
-  },
-  {
     "date": "2026-11-26",
     "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2",
     "summary": "Anthropic has upgraded Claude Fable and Claude Mythos, the models it designs for the most demanding technical challenges.",
@@ -445,6 +389,62 @@
     "summary": "Astral, the team behind popular Python tools, released Ty 1.",
     "source_urls": [
       "https://astral.sh/blog/ty-1.0"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "NSA urges an immediate move to quantum-proof encryption",
+    "summary": "Previously covered on 2026-12-01: an Anthropic paper probed the maths behind 'quantum-proof' encryption, and experts said it still holds.",
+    "source_urls": [
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "MolmoWeb 2: open AI agents that browse the web for you",
+    "summary": "AllenAI released MolmoWeb 2, a family of AI agents that look at web pages and work through long, multi-step browsing tasks on their own.",
+    "source_urls": [
+      "https://huggingface.co/blog/allenai/molmoweb2"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Anthropic maps out possible economic futures with AI",
+    "summary": "Anthropic published a set of scenarios for how AI could reshape the economy — from unprecedented growth to widespread unemployment, or neither.",
+    "source_urls": [
+      "https://www.anthropic.com/institute/econ-scenarios"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Nvidia and SpaceX plan to put data centres in space",
+    "summary": "Nvidia is partnering with SpaceX to launch data centres into orbit, according to The Next Platform.",
+    "source_urls": [
+      "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "GameMaker adopts Godot's rules for AI-written contributions",
+    "summary": "GameMaker, a popular tool for making video games, has adopted the same policy on AI-generated contributions as Godot, another game engine.",
+    "source_urls": [
+      "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Voice Code Bench: testing whether speech AI gets the details exactly right",
+    "summary": "Hugging Face added Voice Code Bench to its Open ASR Leaderboard, which ranks speech-to-text systems.",
+    "source_urls": [
+      "https://huggingface.co/blog/voice-code-bench"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "DeepMind uses AI agents and formal proofs to find faster quantum algorithms",
+    "summary": "Google DeepMind described a system where AI agents search for faster quantum algorithms, and formal verification — machine-checked mathematical proof — confirms that each result is actually correct.",
+    "source_urls": [
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
     ]
   }
 ]
