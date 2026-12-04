@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2",
-    "summary": "Anthropic has upgraded Claude Fable and Claude Mythos, the models it designs for the most demanding technical challenges.",
-    "source_urls": [
-      "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "OpenAI tightens GPT-6.2 usage limits",
-    "summary": "OpenAI has cut how much you can use its GPT-6.",
-    "source_urls": [
-      "https://twitter.com/thsottiaux/status/2125784147889393806"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "The New York Times warns photographers not to update Photoshop",
-    "summary": "The Verge reports that The New York Times has told its photographers not to update Photoshop because of new AI features.",
-    "source_urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "1Password reports a security incident",
-    "summary": "1Password, the password manager used by many companies and individuals, has published an update on a security incident from November 2026.",
-    "source_urls": [
-      "https://1password.com/blog/update-on-nov-2026-security-incident"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Where scientists draw the line on AI agents",
-    "summary": "AllenAI looks at how researchers decide what to hand off to AI.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Turning AI bug reports into fixes maintainers can use",
-    "summary": "In the Codename MDASH pilot, GitHub and Microsoft took thousands of raw AI-generated security findings and filtered them into 99 checked, private reports with suggested fixes, sent to six widely used open-source projects.",
-    "source_urls": [
-      "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Nfs2root: a 12-year-old remote root flaw in Linux's NFS server",
-    "summary": "Researchers disclosed CVE-2026-99362, a bug in the Linux kernel's NFS server — the part that shares folders over a network.",
-    "source_urls": [
-      "https://opensec.in/blog/nfs2root-cve-2026-99362"
-    ]
-  },
-  {
     "date": "2026-11-27",
     "title": "The Situation Report: Anthropic on AI in an Ebola response",
     "summary": "Anthropic published a feature on the Ebola response in Butembo, in the eastern Democratic Republic of the Congo, where community health workers text daily notes on fevers, recoveries and deaths over WhatsApp.",
@@ -445,6 +389,62 @@
     "summary": "Google DeepMind described a system where AI agents search for faster quantum algorithms, and formal verification — machine-checked mathematical proof — confirms that each result is actually correct.",
     "source_urls": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Qwen 4 arrives as an open model built for your own devices",
+    "summary": "The Qwen team released Qwen4-35B-A3B, an open model you can download and run yourself.",
+    "source_urls": [
+      "https://huggingface.co/blog/qwen4"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Claude adds a personal finance feature",
+    "summary": "Anthropic has introduced Personal Finance in Claude, a new feature aimed at helping you with your money.",
+    "source_urls": [
+      "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Cloudflare says it will be fully quantum-proof in 2027",
+    "summary": "Previously covered on 2026-12-03: the NSA urged an immediate move to quantum-proof encryption.",
+    "source_urls": [
+      "https://blog.cloudflare.com/project-quantum-leap/"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Prelude: an open 9-billion-parameter model from Europe",
+    "summary": "OpenEuroLLM announced Prelude 9B, an open AI model developed in Europe.",
+    "source_urls": [
+      "https://openeurollm.eu/blog/prelude-announcement"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Flux 3.1 image model released",
+    "summary": "Black Forest Labs released Flux 3.",
+    "source_urls": [
+      "https://bfl.ai/blog/flux-3-1"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "A 748-billion-parameter DeepSeek model on a single gaming graphics card",
+    "summary": "Axel Labs reports running the unmodified 748B DeepSeek-v4.",
+    "source_urls": [
+      "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Molmo 3 gives an open vision model a sense of 3D space",
+    "summary": "AllenAI introduced Molmo 3, a family of vision-language models (AI that understands both images and text) with open weights, data and code.",
+    "source_urls": [
+      "https://huggingface.co/blog/allenai/molmo3"
     ]
   }
 ]
