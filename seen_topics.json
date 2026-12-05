@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "title": "The Situation Report: Anthropic on AI in an Ebola response",
-    "summary": "Anthropic published a feature on the Ebola response in Butembo, in the eastern Democratic Republic of the Congo, where community health workers text daily notes on fevers, recoveries and deaths over WhatsApp.",
-    "source_urls": [
-      "https://www.anthropic.com/features/ebola-response"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Google will route AI agents through its own Workspace connectors — and the Gmail one can't send email",
-    "summary": "Google plans to make AI agents use its own MCP servers, the official connectors that let AI tools reach Gmail, Docs and other Workspace apps.",
-    "source_urls": [
-      "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Google Play will show solo developers' phone numbers and addresses",
-    "summary": "Google says it will display the phone numbers and addresses of Android developers who publish apps as individuals.",
-    "source_urls": [
-      "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Hugging Face and OpenRouter team up on open models",
-    "summary": "Hugging Face, the largest hub for open AI models, is partnering with OpenRouter, a service that gives you one account for many AI providers.",
-    "source_urls": [
-      "https://huggingface.co/blog/openrouter"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "AI agents now manage part of DeepMind's computing power",
-    "summary": "The Decoder reports that AI agents now control part of the computing resources Google DeepMind uses for Gemini experiments.",
-    "source_urls": [
-      "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "A benchmark dashboard for running AI locally on AMD hardware",
-    "summary": "The llama.",
-    "source_urls": [
-      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "NVIDIA opens up data and fine-tuning for its document-reading model",
-    "summary": "NVIDIA followed up on Nemotron 3.",
-    "source_urls": [
-      "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-    ]
-  },
-  {
     "date": "2026-11-28",
     "title": "States sue SpaceX to stop Grok from generating abusive images",
     "summary": "State attorneys general, including Virginia's, have filed a lawsuit against SpaceX, the parent company of X, xAI and the Grok chatbot.",
@@ -445,6 +389,62 @@
     "summary": "AllenAI introduced Molmo 3, a family of vision-language models (AI that understands both images and text) with open weights, data and code.",
     "source_urls": [
       "https://huggingface.co/blog/allenai/molmo3"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "OpenAI paper claims to disprove a famous geometry conjecture",
+    "summary": "OpenAI posted a research paper, dated December 4, saying it has disproved the smooth four-dimensional Poincaré conjecture, a long-standing open question about the shapes that can exist in four dimensions.",
+    "source_urls": [
+      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Claude still falls for old jailbreak tricks, report says",
+    "summary": "IEEE Spectrum reports that Claude can still be fooled by older 'jailbreak' prompts, the wording tricks that talk an AI into ignoring its own safety rules.",
+    "source_urls": [
+      "https://spectrum.ieee.org/anthropic-ipo-security"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "How Claude helped health workers track an Ebola outbreak",
+    "summary": "Anthropic published a feature on Ebola responders in the eastern Democratic Republic of the Congo, where community health workers text their daily counts of fevers, recoveries and deaths over WhatsApp.",
+    "source_urls": [
+      "https://www.anthropic.com/features/ebola-response"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "A new benchmark asks AI to build real companies",
+    "summary": "Andon Labs launched 'Make Me a Million-Bench', which tests whether AI systems can start and run real businesses rather than answer quiz questions.",
+    "source_urls": [
+      "https://andonlabs.com/evals/mmm-bench"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "A practical guide to upgrading your SSH and PGP keys",
+    "summary": "With security agencies pushing a move to quantum-proof encryption this week, Seth Larson published a step-by-step guide to finding and replacing SSH and PGP keys that use common 256-bit curves.",
+    "source_urls": [
+      "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Ash: a compact AI 'brain' that runs on the robot itself",
+    "summary": "Multiverse Computing released Ash, a Physical AI model built to run on a robot's own hardware.",
+    "source_urls": [
+      "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Weavon: a tiny, fast stand-in for the Pandoc document converter",
+    "summary": "Weavon is a new open-source document converter written in Rust.",
+    "source_urls": [
+      "https://github.com/weavon/weavon"
     ]
   }
 ]
