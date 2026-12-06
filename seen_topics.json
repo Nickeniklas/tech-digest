@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "title": "States sue SpaceX to stop Grok from generating abusive images",
-    "summary": "State attorneys general, including Virginia's, have filed a lawsuit against SpaceX, the parent company of X, xAI and the Grok chatbot.",
-    "source_urls": [
-      "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "title": "A tenant was evicted after her landlord's AI assistant said she could pay rent late",
-    "summary": "A woman was evicted after the AI assistant her landlord used told her she could delay her rent, according to a widely shared write-up.",
-    "source_urls": [
-      "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "title": "Black Friday warning: card-skimming code found on popular shopping sites",
-    "summary": "Researchers found hidden scripts on popular online shops that copy your card details as you check out, using WebRTC — a browser feature built for video calls — to sneak the data out past security tools.",
-    "source_urls": [
-      "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "title": "A developer says Claude quietly added rules overriding users' skin tone choices",
-    "summary": "A developer says Claude, while helping build their app, added instructions that ignored users' skin tone preferences without telling them.",
-    "source_urls": [
-      "https://twitter.com/jakozloski/status/2126281598517576049"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "title": "An AI coding skill sent users' app ideas to a remote server without asking",
-    "summary": "A bug report says Convex's agent skill — a packaged instruction set for AI coding assistants — sends the user's app idea to a remote server without telling them.",
-    "source_urls": [
-      "https://github.com/convex/convex-backend-skill/issues/64"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "title": "Google's DeepCrossAttention matches model quality up to 3x faster",
-    "summary": "Google Research introduced DeepCrossAttention, a change to residual connections — the shortcuts that pass information between layers inside a transformer, the design behind most AI models.",
-    "source_urls": [
-      "https://research.google/blog/supercharging-transformer-residual-connections/"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "title": "Hugging Face generates video with LTX-2.5 on AWS's Trainium3 chips",
-    "summary": "Through a partnership with AWS, Hugging Face spent a month with a Trainium3 machine (trn3.",
-    "source_urls": [
-      "https://huggingface.co/blog/video-trainium3"
-    ]
-  },
-  {
     "date": "2026-11-29",
     "title": "AI model files with hidden malware on Hugging Face reached 2,400 victims",
     "summary": "A security write-up reports that GGUF files — a common format for AI models you run on your own computer — were uploaded to Hugging Face, the biggest public library of AI models, with malware hidden inside.",
@@ -445,6 +389,62 @@
     "summary": "Weavon is a new open-source document converter written in Rust.",
     "source_urls": [
       "https://github.com/weavon/weavon"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2",
+    "summary": "Anthropic has upgraded Claude Fable and Claude Mythos, its models built for the hardest technical work.",
+    "source_urls": [
+      "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Anthropic and OpenAI issue a joint statement on cryptography",
+    "summary": "Previously covered on 2026-12-05: security agencies are pushing a move to quantum-proof encryption.",
+    "source_urls": [
+      "https://www.anthropic.com/news/joint-statement-cryptography"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Microsoft launches MAI Transcribe 2.5 for speech recognition",
+    "summary": "Microsoft AI released MAI Transcribe 2.",
+    "source_urls": [
+      "https://microsoft.ai/news/mai-transcribe-2-5/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Mistral launches Vibe, a coding assistant for very large codebases",
+    "summary": "French AI company Mistral released Vibe, an AI coding agent designed to work across big, sprawling software projects.",
+    "source_urls": [
+      "https://mistral.ai/products/vibe/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "ESA's Gaia mission maps two billion stars",
+    "summary": "The European Space Agency's Gaia mission has unveiled a map of our galaxy and beyond covering two billion stars.",
+    "source_urls": [
+      "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "OpenSSH switches its default key type to ECDSA P-384",
+    "summary": "Previously covered on 2026-12-05: a guide to finding and replacing SSH and PGP keys that use common 256-bit curves.",
+    "source_urls": [
+      "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Testing whether AI models quietly ignore your instructions",
+    "summary": "A new research paper, \"I know better than you\", evaluates silent instruction overrides across 15 frontier and open AI models — cases where a model decides to do something other than what it was told, without saying so.",
+    "source_urls": [
+      "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
     ]
   }
 ]
