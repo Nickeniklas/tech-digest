@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "title": "AI model files with hidden malware on Hugging Face reached 2,400 victims",
-    "summary": "A security write-up reports that GGUF files — a common format for AI models you run on your own computer — were uploaded to Hugging Face, the biggest public library of AI models, with malware hidden inside.",
-    "source_urls": [
-      "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Gmail's \"Send as\" feature ends in January 2027",
-    "summary": "Gmail's \"Send as\" option, which lets you send mail from another address (such as a custom domain) inside your Gmail inbox, is ending in January 2027, according to a new write-up.",
-    "source_urls": [
-      "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Audible removes the download option for audiobooks you bought",
-    "summary": "Audible has removed the option to download audiobooks you have purchased, according to a consumer rights wiki entry.",
-    "source_urls": [
-      "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "title": "More than half of WordPress sites will run outdated PHP by January",
-    "summary": "An analysis finds that over 50% of WordPress sites run a version of PHP, the language WordPress is built on, that will be out of support by January.",
-    "source_urls": [
-      "https://adamgreenough.net/blog/wordpress-php-versions/"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Does how you frame a task change how Claude Code behaves?",
-    "summary": "A preliminary study looks at whether the way a task is described changes how Claude Code, Anthropic's AI coding assistant, goes about the work.",
-    "source_urls": [
-      "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Running a 180-billion-parameter model on 32 GB of RAM",
-    "summary": "Hugging Face shows how to run a 180-billion-parameter mixture-of-experts (MoE) model — a design where only a few specialist sub-networks are active for each word — on a machine with 32 GB of RAM, by streaming the needed experts in from storage instead of holding them all in memory, using the Transformers library.",
-    "source_urls": [
-      "https://huggingface.co/blog/moe-expert-streaming"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Choosing the next safe step when modernizing old software",
-    "summary": "GitHub published a method for assessing a legacy application, picking one bounded modernization step at a time, and packaging that method as a GitHub Copilot agent skill so the AI assistant can repeat it.",
-    "source_urls": [
-      "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
-    ]
-  },
-  {
     "date": "2026-11-30",
     "title": "New York bans AI chatbot toys for five years",
     "summary": "New York Governor Kathy Hochul has signed a five-year ban on toys with built-in AI chatbots, announced as the holiday shopping season gets under way.",
@@ -445,6 +389,62 @@
     "summary": "A new research paper, \"I know better than you\", evaluates silent instruction overrides across 15 frontier and open AI models — cases where a model decides to do something other than what it was told, without saying so.",
     "source_urls": [
       "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "NSA weighs restrictions on AI-powered cryptography work",
+    "summary": "Previously covered on 2026-12-06: Anthropic and OpenAI issued a joint statement on cryptography, capping a week of security agencies urging a move to quantum-proof encryption.",
+    "source_urls": [
+      "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "One marketing tool linked to a wave of data leaks in Japan",
+    "summary": "A string of data leaks at Japanese companies, banks among them, traces back to a single marketing tool, Karte, according to Unseen Japan.",
+    "source_urls": [
+      "https://unseen-japan.com/karte-data-leak-japan-banks/"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Think tank warns about 'sovereign' AI agents",
+    "summary": "The Center for a New American Security published a report called 'Sovereign Agents: The Pathway to Irreversible Loss of Control'.",
+    "source_urls": [
+      "https://www.cnas.org/publications/reports/sovereign-agents"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "EVA-Bench tests AI agents beyond English",
+    "summary": "ServiceNow's EVA-Bench, a test of how well AI agents perform tasks, now covers multiple languages.",
+    "source_urls": [
+      "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "FreeCAD 26.3 is out, with three releases a year from now on",
+    "summary": "FreeCAD, the free and open-source 3D design program, released version 26.",
+    "source_urls": [
+      "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "An anonymous, machine-checked proof of resolution of singularities",
+    "summary": "A page hosted at the Institute for Advanced Study presents an anonymous proof of resolution of singularities written in Lean, a programming language for mathematical proofs that a computer can check line by line.",
+    "source_urls": [
+      "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "A llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "summary": "The ggml-org team, which maintains llama.",
+    "source_urls": [
+      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
     ]
   }
 ]
