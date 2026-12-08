@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "title": "New York bans AI chatbot toys for five years",
-    "summary": "New York Governor Kathy Hochul has signed a five-year ban on toys with built-in AI chatbots, announced as the holiday shopping season gets under way.",
-    "source_urls": [
-      "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Nearly 2 billion logins found in an open database",
-    "summary": "Researchers at ExpressVPN found a publicly accessible database holding close to 2 billion usernames and passwords.",
-    "source_urls": [
-      "https://www.expressvpn.com/research/2billion-credentials-exposed"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Federal cases trace $974 million in Nvidia chips to China",
-    "summary": "Four US federal cases follow how about $974 million worth of Nvidia AI chips and servers allegedly made their way to China despite export limits.",
-    "source_urls": [
-      "https://ailately.com/articles/chip-smuggling-route-to-china"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "title": "A hobbyist and Claude find a possible dwarf planet",
-    "summary": "Joshua Wolk describes how he worked with Claude to sift astronomy data and spot a candidate dwarf planet.",
-    "source_urls": [
-      "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Cloudflare tracks how much of the web uses quantum-proof encryption",
-    "summary": "Cloudflare Radar now shows how widely post-quantum encryption is used — protection designed to hold up even against future quantum computers.",
-    "source_urls": [
-      "https://radar.cloudflare.com/post-quantum"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "title": "AI text generation up to 7.5x faster, with identical output",
-    "summary": "A new research paper describes a method that makes language models produce text up to 7.",
-    "source_urls": [
-      "https://arxiv.org/abs/2611.33896"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "title": "GitHub rebuilds its Git storage so thousands of agents can push at once",
-    "summary": "GitHub explained its new Git storage architecture, designed so thousands of AI agents can push changes to a single repository at the same time.",
-    "source_urls": [
-      "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/"
-    ]
-  },
-  {
     "date": "2026-12-01",
     "title": "Anthropic paper probes 'quantum-proof' encryption; experts say it still holds",
     "summary": "A paper in Anthropic's public formal-math repository describes new quantum algorithms aimed at lattices, the mathematical structures most next-generation 'quantum-proof' encryption is built on.",
@@ -445,6 +389,54 @@
     "summary": "The ggml-org team, which maintains llama.",
     "source_urls": [
       "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Small add-ons help open AI models work better in everyday tools",
+    "summary": "Hugging Face describes 'harness adapters': small add-on trainings that help open AI models (ones anyone can download) work well inside a specific app or assistant.",
+    "source_urls": [
+      "https://huggingface.co/blog/harness-adapters-for-all"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Researcher finds a serious, unknown flaw in Zoom's video handling",
+    "summary": "A security researcher published how they found a 'zero-day' flaw in the custom video format Zoom uses, which could let an attacker run their own code on someone else's computer.",
+    "source_urls": [
+      "https://mrbruh.com/zoom/"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "TeamViewer warns of a critical chain of flaws in its apps",
+    "summary": "TeamViewer, the remote-access tool IT teams use to take over your screen for support, published a security bulletin about a critical chain of vulnerabilities in its client apps.",
+    "source_urls": [
+      "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Old GPT model names on OpenRouter quietly lead to newer models",
+    "summary": "Ethan Mollick points out that OpenRouter, a service that gives access to many AI models in one place, still lists GPT-4 and GPT-3.",
+    "source_urls": [
+      "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Cohere releases Transcribe 2, an open speech-to-text model",
+    "summary": "Cohere released Transcribe 2, a speech recognition model with open weights, meaning organisations can download it and run it on their own systems.",
+    "source_urls": [
+      "https://cohere.com/blog/transcribe-2"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Two long-hidden Linux flaws surface on the same day",
+    "summary": "Two Linux kernel bugs were disclosed together.",
+    "source_urls": [
+      "https://www.openwall.com/lists/oss-security/2026/12/07/3"
     ]
   }
 ]
