@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "title": "Anthropic paper probes 'quantum-proof' encryption; experts say it still holds",
-    "summary": "A paper in Anthropic's public formal-math repository describes new quantum algorithms aimed at lattices, the mathematical structures most next-generation 'quantum-proof' encryption is built on.",
-    "source_urls": [
-      "https://blog.cloudflare.com/pq-is-still-safe/"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "DoorDash cut its AI search costs by 98%",
-    "summary": "DoorDash says it reduced what it spends on language-model-powered search by 98% without losing accuracy.",
-    "source_urls": [
-      "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "IBM releases small open models that turn any page into structured documents",
-    "summary": "IBM's Docling team released Granite Docling V2, two compact, open models that convert a page into a complete, structured document — keeping tables, formulas, lists, pictures and reading order intact.",
-    "source_urls": [
-      "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Claude Mythos 5.2 comes to US government cloud for cyber defenders",
-    "summary": "Anthropic says US public-sector security teams can now use Claude Mythos 5.",
-    "source_urls": [
-      "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "More open-source projects now take security reports privately",
-    "summary": "GitHub says more repositories are opening a private channel for vulnerability reports, and researchers are using it at record scale.",
-    "source_urls": [
-      "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Olmicro: five fully open small language models",
-    "summary": "AllenAI released Olmicro, a suite of five fully open base language models ranging from 275 million to 2.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/olmicro"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Inside GitHub Copilot's multi-agent code review",
-    "summary": "GitHub explained how Copilot code review combines several independent AI reviewers on the same change, rather than relying on a single pass.",
-    "source_urls": [
-      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
-    ]
-  },
-  {
     "date": "2026-12-02",
     "title": "Amazon releases Ergo, an open AI model built to be fast and cheap",
     "summary": "Amazon has launched Amazon Ergo, an open-weights AI model — meaning the model itself is published so companies can download it and run it on their own systems.",
@@ -437,6 +381,62 @@
     "summary": "Two Linux kernel bugs were disclosed together.",
     "source_urls": [
       "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Anthropic updates Claude's rules on code-breaking research",
+    "summary": "Previously covered on 2026-12-07: the NSA was weighing restrictions on AI-powered cryptography work.",
+    "source_urls": [
+      "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Google releases Nano Banana 3, its new image model",
+    "summary": "Google has launched Nano Banana 3, the latest version of the Gemini image model people use to create and edit pictures by describing what they want.",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "SPECTER3: smarter search for scientific papers and patents",
+    "summary": "AllenAI released SPECTER3, a family of AI models that help search tools find scientific papers and patents by meaning rather than exact keywords, plus a new set of tests to measure how well such tools work.",
+    "source_urls": [
+      "https://huggingface.co/blog/allenai/specter3"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Apple offers iPhones that can be locked down for missed payments",
+    "summary": "Apple launched a new way to buy an iPhone on managed financing, where the phone can be restricted remotely if payments are missed, 9to5Mac reports.",
+    "source_urls": [
+      "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Hugging Face switches on quantum-proof SSH keys today",
+    "summary": "Today at 09:00 UTC, Hugging Face rotates the security keys behind its Git, Spaces and Jobs connections, adding a quantum-resistant key to each.",
+    "source_urls": [
+      "https://huggingface.co/blog/ssh-post-quantum"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "GitHub's Copilot Fusion claims the top spot among coding agents at a third of the cost",
+    "summary": "GitHub introduced Copilot Fusion, an approach for its AI coding assistant that it says ranks first among coding agents while costing about one-third as much to run.",
+    "source_urls": [
+      "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Chrome moves its config signing to hybrid post-quantum signatures",
+    "summary": "Chrome has switched the signatures that protect its configuration updates from P-256, a standard elliptic-curve signature, to a hybrid of ML-DSA — a post-quantum signature scheme — combined with P-256, as noted by cryptographer Paul Miller.",
+    "source_urls": [
+      "https://twitter.com/paulmillr/status/2129049156719427881"
     ]
   }
 ]
