@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "title": "Amazon releases Ergo, an open AI model built to be fast and cheap",
-    "summary": "Amazon has launched Amazon Ergo, an open-weights AI model — meaning the model itself is published so companies can download it and run it on their own systems.",
-    "source_urls": [
-      "https://www.aboutamazon.com/amazon-ergo"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "title": "DR Tulu 2: an open AI research assistant anyone can inspect",
-    "summary": "AllenAI released DR Tulu 2, a 'deep research' agent — the kind of AI that searches many sources and writes up a report for you.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/dr-tulu2"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Google DeepMind's CellGemma predicts how cells respond, to speed up cancer research",
-    "summary": "Google DeepMind introduced CellGemma, an AI model that predicts how cells will respond, aimed at helping cancer researchers decide which experiments are worth running.",
-    "source_urls": [
-      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Why taking a break can make your AI bill bigger",
-    "summary": "A cost analysis compares how long Claude and GPT keep a conversation's earlier text 'cached' — stored so it is cheaper to reuse.",
-    "source_urls": [
-      "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Diagrams drawn with code beat AI-generated pictures for explaining things",
-    "summary": "Simon Willison argues that asking an AI to draw an illustration by writing code produces more useful results than asking an image model for a picture.",
-    "source_urls": [
-      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "title": "IBM improves an AI agent without changing the model",
-    "summary": "IBM Research tested CUGA, its open-source agent, on the VAKRA benchmark using the GPT-OSS-120B model.",
-    "source_urls": [
-      "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Ty 1.0: a fast type checker for Python reaches its first stable release",
-    "summary": "Astral, the team behind popular Python tools, released Ty 1.",
-    "source_urls": [
-      "https://astral.sh/blog/ty-1.0"
-    ]
-  },
-  {
     "date": "2026-12-03",
     "title": "NSA urges an immediate move to quantum-proof encryption",
     "summary": "Previously covered on 2026-12-01: an Anthropic paper probed the maths behind 'quantum-proof' encryption, and experts said it still holds.",
@@ -437,6 +381,62 @@
     "summary": "Chrome has switched the signatures that protect its configuration updates from P-256, a standard elliptic-curve signature, to a hybrid of ML-DSA — a post-quantum signature scheme — combined with P-256, as noted by cryptographer Paul Miller.",
     "source_urls": [
       "https://twitter.com/paulmillr/status/2129049156719427881"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Anthropic opens Explore, an app store for Claude artifacts",
+    "summary": "Anthropic announced Explore, a place to browse and use artifacts — the small apps, tools and pages people build inside Claude — made by other users.",
+    "source_urls": [
+      "https://claude.com/resources/articles/explore-artifacts"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "US draft law could restrict publishing open AI models",
+    "summary": "A draft bill from Rep.",
+    "source_urls": [
+      "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "UK safety institute: Kimi K3.1 Pro matches Claude Mythos 5 on hacking tests",
+    "summary": "The UK's AI Security Institute reports that Kimi K3.",
+    "source_urls": [
+      "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Backblaze tracking pixel sent customers' file names to LinkedIn",
+    "summary": "A Backblaze customer found that a tracking pixel — an invisible bit of marketing code — was sending the names of their stored files to LinkedIn, Ars Technica reports.",
+    "source_urls": [
+      "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Attackers are already exploiting Fortinet and Cisco security flaws",
+    "summary": "Fortinet confirmed a login-bypass flaw in FortiManager, rated 9.",
+    "source_urls": [
+      "https://www.fortiguard.com/psirt/FG-IR-26-290"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Meta's Universal Brain Model reads signals from five kinds of brain devices",
+    "summary": "Meta's research team released the Universal Brain Model: a single encoder — the part of an AI system that turns raw signals into something it can work with — trained on 113,000 hours of brain recordings from five different types of brain-sensing devices.",
+    "source_urls": [
+      "https://github.com/facebookresearch/universal-brain"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "recall-eval: testing whether an AI agent's memory finds the right answer",
+    "summary": "Hugging Face introduced recall-eval, a benchmark for the memory tools that let coding agents remember things between sessions.",
+    "source_urls": [
+      "https://huggingface.co/blog/recall-eval"
     ]
   }
 ]
