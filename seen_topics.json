@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "title": "NSA urges an immediate move to quantum-proof encryption",
-    "summary": "Previously covered on 2026-12-01: an Anthropic paper probed the maths behind 'quantum-proof' encryption, and experts said it still holds.",
-    "source_urls": [
-      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "MolmoWeb 2: open AI agents that browse the web for you",
-    "summary": "AllenAI released MolmoWeb 2, a family of AI agents that look at web pages and work through long, multi-step browsing tasks on their own.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/molmoweb2"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "Anthropic maps out possible economic futures with AI",
-    "summary": "Anthropic published a set of scenarios for how AI could reshape the economy — from unprecedented growth to widespread unemployment, or neither.",
-    "source_urls": [
-      "https://www.anthropic.com/institute/econ-scenarios"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "Nvidia and SpaceX plan to put data centres in space",
-    "summary": "Nvidia is partnering with SpaceX to launch data centres into orbit, according to The Next Platform.",
-    "source_urls": [
-      "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "GameMaker adopts Godot's rules for AI-written contributions",
-    "summary": "GameMaker, a popular tool for making video games, has adopted the same policy on AI-generated contributions as Godot, another game engine.",
-    "source_urls": [
-      "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "Voice Code Bench: testing whether speech AI gets the details exactly right",
-    "summary": "Hugging Face added Voice Code Bench to its Open ASR Leaderboard, which ranks speech-to-text systems.",
-    "source_urls": [
-      "https://huggingface.co/blog/voice-code-bench"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "DeepMind uses AI agents and formal proofs to find faster quantum algorithms",
-    "summary": "Google DeepMind described a system where AI agents search for faster quantum algorithms, and formal verification — machine-checked mathematical proof — confirms that each result is actually correct.",
-    "source_urls": [
-      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-    ]
-  },
-  {
     "date": "2026-12-04",
     "title": "Qwen 4 arrives as an open model built for your own devices",
     "summary": "The Qwen team released Qwen4-35B-A3B, an open model you can download and run yourself.",
@@ -437,6 +381,62 @@
     "summary": "Hugging Face introduced recall-eval, a benchmark for the memory tools that let coding agents remember things between sessions.",
     "source_urls": [
       "https://huggingface.co/blog/recall-eval"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Anthropic maps out possible futures for an AI-shaped economy",
+    "summary": "Anthropic published 'Scenarios for our economic future', which sets out different ways AI could reshape the economy, from unprecedented growth to widespread unemployment, or neither.",
+    "source_urls": [
+      "https://www.anthropic.com/institute/econ-scenarios"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Google launches Gemini Transcribe 1",
+    "summary": "Google has released Gemini Transcribe 1, a new speech-to-text model in its Gemini family.",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "An open speech-recognition model that runs from phone to server",
+    "summary": "Tether AI Research released TranscribePsy2, the second generation of its open speech recognition models, in two sizes.",
+    "source_urls": [
+      "https://huggingface.co/blog/qvac/transcribepsy2"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "GitLab update shipped a prompt injection to every instance, writer says",
+    "summary": "A widely shared blog post argues that GitLab pushed a 'prompt injection' — hidden text that can steer an AI assistant into doing something it shouldn't — to every GitLab installation.",
+    "source_urls": [
+      "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "AlphaFold Kinome maps how cells pass signals around",
+    "summary": "Google DeepMind introduced AlphaFold Kinome, work aimed at mapping the 'internal wiring' of the cell.",
+    "source_urls": [
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Anthropic: the training data itself can push models toward misalignment",
+    "summary": "Anthropic's alignment team published research finding that pretraining data — the huge pile of text a model first learns from — can play a large role in whether the model later behaves in ways its developers didn't intend.",
+    "source_urls": [
+      "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "ZAYA1.5-8B-Diffusion: a small coding model that writes text a different way",
+    "summary": "Zyphra released ZAYA1.",
+    "source_urls": [
+      "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
     ]
   }
 ]
