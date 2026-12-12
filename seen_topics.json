@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "title": "Qwen 4 arrives as an open model built for your own devices",
-    "summary": "The Qwen team released Qwen4-35B-A3B, an open model you can download and run yourself.",
-    "source_urls": [
-      "https://huggingface.co/blog/qwen4"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Claude adds a personal finance feature",
-    "summary": "Anthropic has introduced Personal Finance in Claude, a new feature aimed at helping you with your money.",
-    "source_urls": [
-      "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Cloudflare says it will be fully quantum-proof in 2027",
-    "summary": "Previously covered on 2026-12-03: the NSA urged an immediate move to quantum-proof encryption.",
-    "source_urls": [
-      "https://blog.cloudflare.com/project-quantum-leap/"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Prelude: an open 9-billion-parameter model from Europe",
-    "summary": "OpenEuroLLM announced Prelude 9B, an open AI model developed in Europe.",
-    "source_urls": [
-      "https://openeurollm.eu/blog/prelude-announcement"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Flux 3.1 image model released",
-    "summary": "Black Forest Labs released Flux 3.",
-    "source_urls": [
-      "https://bfl.ai/blog/flux-3-1"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "title": "A 748-billion-parameter DeepSeek model on a single gaming graphics card",
-    "summary": "Axel Labs reports running the unmodified 748B DeepSeek-v4.",
-    "source_urls": [
-      "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Molmo 3 gives an open vision model a sense of 3D space",
-    "summary": "AllenAI introduced Molmo 3, a family of vision-language models (AI that understands both images and text) with open weights, data and code.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/molmo3"
-    ]
-  },
-  {
     "date": "2026-12-05",
     "title": "OpenAI paper claims to disprove a famous geometry conjecture",
     "summary": "OpenAI posted a research paper, dated December 4, saying it has disproved the smooth four-dimensional Poincaré conjecture, a long-standing open question about the shapes that can exist in four dimensions.",
@@ -437,6 +381,62 @@
     "summary": "Zyphra released ZAYA1.",
     "source_urls": [
       "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "OpenAI releases GPT-6.3 Astra, close to the top at a lower price",
+    "summary": "OpenAI launched GPT-6.",
+    "source_urls": [
+      "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Google puts TensorFlow into maintenance mode",
+    "summary": "Google says TensorFlow, its once-dominant toolkit for building AI, is entering maintenance mode: it will be kept working, but no longer actively developed.",
+    "source_urls": [
+      "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "A user says Claude stopped helping over suspected Kindle DRM removal",
+    "summary": "A widely shared post describes Claude suspecting the user was removing copy protection from Kindle books they own, and refusing to continue.",
+    "source_urls": [
+      "https://twitter.com/jcenters/status/2131159012800626885"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PostHog explains an attack on its systems",
+    "summary": "PostHog, a popular website analytics company, published an account of an attack against it and the steps it's taking in response.",
+    "source_urls": [
+      "https://posthog.com/blog/posthog-attack-dec-2026"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Portable Markdown pitches itself as a PDF alternative",
+    "summary": "Portable Markdown is a new document format proposed as a lighter alternative to PDF, built on Markdown — the simple text formatting used in many note-taking apps.",
+    "source_urls": [
+      "https://portablemarkdown.com"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "NVIDIA publishes the training data behind its Nemotron models",
+    "summary": "NVIDIA released the training data behind its Nemotron 3 and 3.",
+    "source_urls": [
+      "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "hf-s3ream copies petabytes from Amazon S3 to Hugging Face",
+    "summary": "Hugging Face introduced hf-s3ream, a tool that copies data from an Amazon S3 bucket into a Hugging Face Storage Bucket.",
+    "source_urls": [
+      "https://huggingface.co/blog/hf-s3ream"
     ]
   }
 ]
