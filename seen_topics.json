@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2",
-    "summary": "Anthropic has upgraded Claude Fable and Claude Mythos, its models built for the hardest technical work.",
-    "source_urls": [
-      "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Anthropic and OpenAI issue a joint statement on cryptography",
-    "summary": "Previously covered on 2026-12-05: security agencies are pushing a move to quantum-proof encryption.",
-    "source_urls": [
-      "https://www.anthropic.com/news/joint-statement-cryptography"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Microsoft launches MAI Transcribe 2.5 for speech recognition",
-    "summary": "Microsoft AI released MAI Transcribe 2.",
-    "source_urls": [
-      "https://microsoft.ai/news/mai-transcribe-2-5/"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Mistral launches Vibe, a coding assistant for very large codebases",
-    "summary": "French AI company Mistral released Vibe, an AI coding agent designed to work across big, sprawling software projects.",
-    "source_urls": [
-      "https://mistral.ai/products/vibe/"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "title": "ESA's Gaia mission maps two billion stars",
-    "summary": "The European Space Agency's Gaia mission has unveiled a map of our galaxy and beyond covering two billion stars.",
-    "source_urls": [
-      "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "title": "OpenSSH switches its default key type to ECDSA P-384",
-    "summary": "Previously covered on 2026-12-05: a guide to finding and replacing SSH and PGP keys that use common 256-bit curves.",
-    "source_urls": [
-      "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Testing whether AI models quietly ignore your instructions",
-    "summary": "A new research paper, \"I know better than you\", evaluates silent instruction overrides across 15 frontier and open AI models — cases where a model decides to do something other than what it was told, without saying so.",
-    "source_urls": [
-      "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
-    ]
-  },
-  {
     "date": "2026-12-07",
     "title": "NSA weighs restrictions on AI-powered cryptography work",
     "summary": "Previously covered on 2026-12-06: Anthropic and OpenAI issued a joint statement on cryptography, capping a week of security agencies urging a move to quantum-proof encryption.",
@@ -437,6 +381,62 @@
     "summary": "Part 2 of a Hugging Face series trains small AI agents to collaborate locally and cheaply.",
     "source_urls": [
       "https://huggingface.co/blog/training-swarms-part-2"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2",
+    "summary": "Anthropic upgraded Claude Fable and Claude Mythos, its models built for the hardest technical work.",
+    "source_urls": [
+      "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "AI now writes the equivalent of the public internet every 15 days",
+    "summary": "A new analysis from sid.",
+    "source_urls": [
+      "https://www.sid.ai/research/llm-output-vs-human-text"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "An AI agent cracked HDMI's copy protection using keys from 303 monitors",
+    "summary": "An AI agent broke HDCP 2.",
+    "source_urls": [
+      "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Developer says Claude models keep breaking rules written in 'skills'",
+    "summary": "A widely shared post argues that Anthropic's Opus and Sonnet models often ignore rules written into skills, the instruction packs that tell an AI assistant how to do a task your way.",
+    "source_urls": [
+      "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "A free guide to civil court for people without a lawyer",
+    "summary": "Free Law Project launched a litigant portal that walks people through civil court when they show up without a lawyer.",
+    "source_urls": [
+      "https://free.law/justice-initiatives/litigant-portal/"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "A timing leak in Dropbear SSH can expose private keys",
+    "summary": "CVE-2026-146431 describes a timing leak in Dropbear, a small SSH server common on routers and embedded devices.",
+    "source_urls": [
+      "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Deterministic BitTorrent hashes for open-weight models",
+    "summary": "A new packing spec from the pirateface project defines a fixed way to bundle open-weight AI model files so that anyone packing the same model gets the exact same BitTorrent infohash, the fingerprint that identifies a torrent.",
+    "source_urls": [
+      "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
     ]
   }
 ]
