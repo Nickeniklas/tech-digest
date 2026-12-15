@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "title": "NSA weighs restrictions on AI-powered cryptography work",
-    "summary": "Previously covered on 2026-12-06: Anthropic and OpenAI issued a joint statement on cryptography, capping a week of security agencies urging a move to quantum-proof encryption.",
-    "source_urls": [
-      "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "title": "One marketing tool linked to a wave of data leaks in Japan",
-    "summary": "A string of data leaks at Japanese companies, banks among them, traces back to a single marketing tool, Karte, according to Unseen Japan.",
-    "source_urls": [
-      "https://unseen-japan.com/karte-data-leak-japan-banks/"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "title": "Think tank warns about 'sovereign' AI agents",
-    "summary": "The Center for a New American Security published a report called 'Sovereign Agents: The Pathway to Irreversible Loss of Control'.",
-    "source_urls": [
-      "https://www.cnas.org/publications/reports/sovereign-agents"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "title": "EVA-Bench tests AI agents beyond English",
-    "summary": "ServiceNow's EVA-Bench, a test of how well AI agents perform tasks, now covers multiple languages.",
-    "source_urls": [
-      "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "title": "FreeCAD 26.3 is out, with three releases a year from now on",
-    "summary": "FreeCAD, the free and open-source 3D design program, released version 26.",
-    "source_urls": [
-      "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "title": "An anonymous, machine-checked proof of resolution of singularities",
-    "summary": "A page hosted at the Institute for Advanced Study presents an anonymous proof of resolution of singularities written in Lean, a programming language for mathematical proofs that a computer can check line by line.",
-    "source_urls": [
-      "https://www.math.ias.edu/~bhatt/resolutions/index.html"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "title": "A llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "summary": "The ggml-org team, which maintains llama.",
-    "source_urls": [
-      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    ]
-  },
-  {
     "date": "2026-12-08",
     "title": "Small add-ons help open AI models work better in everyday tools",
     "summary": "Hugging Face describes 'harness adapters': small add-on trainings that help open AI models (ones anyone can download) work well inside a specific app or assistant.",
@@ -437,6 +381,54 @@
     "summary": "A new packing spec from the pirateface project defines a fixed way to bundle open-weight AI model files so that anyone packing the same model gets the exact same BitTorrent infohash, the fingerprint that identifies a torrent.",
     "source_urls": [
       "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "IBM researchers teach AI to check the rules you gave it",
+    "summary": "IBM Research, writing on the Hugging Face blog, describes 'programmatic inference': the AI turns your request into a small program that checks things like word limits, item order, and whether totals match a table, then fixes its answer before you see it.",
+    "source_urls": [
+      "https://huggingface.co/blog/ibm-research/programmatic-inference"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Google introduces Gemini Agent",
+    "summary": "Google has published an overview page for Gemini Agent, a version of its Gemini assistant built to carry out tasks for you rather than only answer questions.",
+    "source_urls": [
+      "https://gemini.google/overview/agent/"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "France's Treasury reports unauthorized access to its systems",
+    "summary": "France's Ministry of Finance says someone gained unauthorized access to the information system of its Treasury directorate.",
+    "source_urls": [
+      "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Microsoft 365 reports a service degradation",
+    "summary": "Microsoft's status page is reporting degraded service for Microsoft 365, the suite behind Outlook, Teams, Word, and Excel.",
+    "source_urls": [
+      "https://status.cloud.microsoft/#2026-12-14"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Your MacBook's motion sensor can reveal what you type",
+    "summary": "A new open-source project, keytremor, shows that the motion sensor inside MacBooks picks up typing vibrations clearly enough to work out which keys were pressed.",
+    "source_urls": [
+      "https://github.com/ds-kimi/keytremor"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "A calculator for how much memory an AI model needs",
+    "summary": "Sebastian Raschka, a well-known AI educator, added a memory calculator to his LLM Architecture Gallery.",
+    "source_urls": [
+      "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
     ]
   }
 ]
