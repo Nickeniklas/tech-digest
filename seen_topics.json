@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "title": "Small add-ons help open AI models work better in everyday tools",
-    "summary": "Hugging Face describes 'harness adapters': small add-on trainings that help open AI models (ones anyone can download) work well inside a specific app or assistant.",
-    "source_urls": [
-      "https://huggingface.co/blog/harness-adapters-for-all"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Researcher finds a serious, unknown flaw in Zoom's video handling",
-    "summary": "A security researcher published how they found a 'zero-day' flaw in the custom video format Zoom uses, which could let an attacker run their own code on someone else's computer.",
-    "source_urls": [
-      "https://mrbruh.com/zoom/"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "title": "TeamViewer warns of a critical chain of flaws in its apps",
-    "summary": "TeamViewer, the remote-access tool IT teams use to take over your screen for support, published a security bulletin about a critical chain of vulnerabilities in its client apps.",
-    "source_urls": [
-      "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Old GPT model names on OpenRouter quietly lead to newer models",
-    "summary": "Ethan Mollick points out that OpenRouter, a service that gives access to many AI models in one place, still lists GPT-4 and GPT-3.",
-    "source_urls": [
-      "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Cohere releases Transcribe 2, an open speech-to-text model",
-    "summary": "Cohere released Transcribe 2, a speech recognition model with open weights, meaning organisations can download it and run it on their own systems.",
-    "source_urls": [
-      "https://cohere.com/blog/transcribe-2"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Two long-hidden Linux flaws surface on the same day",
-    "summary": "Two Linux kernel bugs were disclosed together.",
-    "source_urls": [
-      "https://www.openwall.com/lists/oss-security/2026/12/07/3"
-    ]
-  },
-  {
     "date": "2026-12-09",
     "title": "Anthropic updates Claude's rules on code-breaking research",
     "summary": "Previously covered on 2026-12-07: the NSA was weighing restrictions on AI-powered cryptography work.",
@@ -429,6 +381,62 @@
     "summary": "Sebastian Raschka, a well-known AI educator, added a memory calculator to his LLM Architecture Gallery.",
     "source_urls": [
       "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Google DeepMind releases Lyria 4 for music generation",
+    "summary": "Google DeepMind introduced Lyria 4, the latest version of its AI music model, describing it as a shift from simply generating music to 'co-production', where the AI works with you on a track.",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Reviewers find TV firmware that names them, apparently to cheat their tests",
+    "summary": "Rtings, a well-known product-review site, says it found TV firmware that mentions Rtings by name and appears to change the TV's behavior during its testing.",
+    "source_urls": [
+      "https://www.youtube.com/watch?v=1Lka-hNXP74"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Researcher publishes an iPhone security flaw after Apple didn't respond",
+    "summary": "A security researcher has released details of an unpatched iOS flaw, a so-called zero-day, saying Apple never replied to their report.",
+    "source_urls": [
+      "https://github.com/lostfnm/hotd0g"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Krebs: AI hacking tools are punishing old, unpatched systems",
+    "summary": "Security journalist Brian Krebs argues that AI-powered attack tools are 'making margin calls' on tech debt, meaning they quickly find and exploit the outdated software organizations have put off fixing.",
+    "source_urls": [
+      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Generate images, video and music right in your browser",
+    "summary": "Hugging Face released Diffusers.",
+    "source_urls": [
+      "https://huggingface.co/blog/diffusersjs"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "NVIDIA and Kumo teach a language model to predict from spreadsheets",
+    "summary": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal language model that pairs an LLM with NVIDIA Kumo Tabular, a tabular foundation model encoder, so it can make predictions directly from rows and columns of data using in-context learning.",
+    "source_urls": [
+      "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Phonon open-sources three tiny text-to-speech models",
+    "summary": "Phonon released three open text-to-speech models ranging from 12 MB to 22 MB in size, following its recent expansion to 15 languages.",
+    "source_urls": [
+      "https://huggingface.co/blog/phonon-small"
     ]
   }
 ]
