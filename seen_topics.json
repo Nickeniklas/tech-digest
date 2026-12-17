@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "title": "Anthropic updates Claude's rules on code-breaking research",
-    "summary": "Previously covered on 2026-12-07: the NSA was weighing restrictions on AI-powered cryptography work.",
-    "source_urls": [
-      "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Google releases Nano Banana 3, its new image model",
-    "summary": "Google has launched Nano Banana 3, the latest version of the Gemini image model people use to create and edit pictures by describing what they want.",
-    "source_urls": [
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "SPECTER3: smarter search for scientific papers and patents",
-    "summary": "AllenAI released SPECTER3, a family of AI models that help search tools find scientific papers and patents by meaning rather than exact keywords, plus a new set of tests to measure how well such tools work.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/specter3"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Apple offers iPhones that can be locked down for missed payments",
-    "summary": "Apple launched a new way to buy an iPhone on managed financing, where the phone can be restricted remotely if payments are missed, 9to5Mac reports.",
-    "source_urls": [
-      "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Hugging Face switches on quantum-proof SSH keys today",
-    "summary": "Today at 09:00 UTC, Hugging Face rotates the security keys behind its Git, Spaces and Jobs connections, adding a quantum-resistant key to each.",
-    "source_urls": [
-      "https://huggingface.co/blog/ssh-post-quantum"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "GitHub's Copilot Fusion claims the top spot among coding agents at a third of the cost",
-    "summary": "GitHub introduced Copilot Fusion, an approach for its AI coding assistant that it says ranks first among coding agents while costing about one-third as much to run.",
-    "source_urls": [
-      "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Chrome moves its config signing to hybrid post-quantum signatures",
-    "summary": "Chrome has switched the signatures that protect its configuration updates from P-256, a standard elliptic-curve signature, to a hybrid of ML-DSA — a post-quantum signature scheme — combined with P-256, as noted by cryptographer Paul Miller.",
-    "source_urls": [
-      "https://twitter.com/paulmillr/status/2129049156719427881"
-    ]
-  },
-  {
     "date": "2026-12-10",
     "title": "Anthropic opens Explore, an app store for Claude artifacts",
     "summary": "Anthropic announced Explore, a place to browse and use artifacts — the small apps, tools and pages people build inside Claude — made by other users.",
@@ -437,6 +381,62 @@
     "summary": "Phonon released three open text-to-speech models ranging from 12 MB to 22 MB in size, following its recent expansion to 15 languages.",
     "source_urls": [
       "https://huggingface.co/blog/phonon-small"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Canada passes Bill C-22, and a VPN company says it is leaving",
+    "summary": "Canada has passed Bill C-22, a law that critics on Hacker News describe as privacy-destroying.",
+    "source_urls": [
+      "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Redis confirms a breach of customer database backups",
+    "summary": "Redis, a company whose database software powers many websites and apps, says attackers took 8.",
+    "source_urls": [
+      "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Tapping 'Don't Allow' didn't stop an iPhone app from using the camera",
+    "summary": "A researcher found a flaw in iOS where an app could still use your camera after you refused it permission.",
+    "source_urls": [
+      "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Google adds Gemini Live Duplex 1 and Gemini Titanium",
+    "summary": "Google announced two new Gemini models: Gemini Live 1 and Live Duplex 1 for spoken conversation, and Gemini Titanium, aimed at cyber defense.",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Allstate says AI tools attack it almost nonstop",
+    "summary": "Insurer Allstate posted a service update saying it has been attacked almost continuously by AI tools.",
+    "source_urls": [
+      "https://www.allstate.com/serviceupdate"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Hugging Face tokenizers reaches 1.0, up to 50x faster",
+    "summary": "Hugging Face released version 1.",
+    "source_urls": [
+      "https://huggingface.co/blog/tokenizers-v1-release"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "A busy day for server security patches",
+    "summary": "PgBouncer 1.",
+    "source_urls": [
+      "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
     ]
   }
 ]
