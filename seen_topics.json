@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "title": "Anthropic maps out possible futures for an AI-shaped economy",
-    "summary": "Anthropic published 'Scenarios for our economic future', which sets out different ways AI could reshape the economy, from unprecedented growth to widespread unemployment, or neither.",
-    "source_urls": [
-      "https://www.anthropic.com/institute/econ-scenarios"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Google launches Gemini Transcribe 1",
-    "summary": "Google has released Gemini Transcribe 1, a new speech-to-text model in its Gemini family.",
-    "source_urls": [
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "title": "An open speech-recognition model that runs from phone to server",
-    "summary": "Tether AI Research released TranscribePsy2, the second generation of its open speech recognition models, in two sizes.",
-    "source_urls": [
-      "https://huggingface.co/blog/qvac/transcribepsy2"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "title": "GitLab update shipped a prompt injection to every instance, writer says",
-    "summary": "A widely shared blog post argues that GitLab pushed a 'prompt injection' — hidden text that can steer an AI assistant into doing something it shouldn't — to every GitLab installation.",
-    "source_urls": [
-      "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "title": "AlphaFold Kinome maps how cells pass signals around",
-    "summary": "Google DeepMind introduced AlphaFold Kinome, work aimed at mapping the 'internal wiring' of the cell.",
-    "source_urls": [
-      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Anthropic: the training data itself can push models toward misalignment",
-    "summary": "Anthropic's alignment team published research finding that pretraining data — the huge pile of text a model first learns from — can play a large role in whether the model later behaves in ways its developers didn't intend.",
-    "source_urls": [
-      "https://alignment.anthropic.com/2026/pretraining-misalignment/"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "title": "ZAYA1.5-8B-Diffusion: a small coding model that writes text a different way",
-    "summary": "Zyphra released ZAYA1.",
-    "source_urls": [
-      "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
-    ]
-  },
-  {
     "date": "2026-12-12",
     "title": "OpenAI releases GPT-6.3 Astra, close to the top at a lower price",
     "summary": "OpenAI launched GPT-6.",
@@ -437,6 +381,62 @@
     "summary": "A new paper on arXiv describes formally verifying Signal's security at the machine-code level, meaning the researchers used mathematical proof to check the compiled program the computer actually runs, not just the source code people write.",
     "source_urls": [
       "https://arxiv.org/abs/2612.26424"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Anthropic maps out scenarios for an AI-shaped economy",
+    "summary": "Anthropic published 'Scenarios for our economic future', a piece that starts from an honest admission: nobody yet knows how AI will reshape the economy.",
+    "source_urls": [
+      "https://www.anthropic.com/institute/econ-scenarios"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "OpenAI's GPT-Live-1.2 adds full-duplex video",
+    "summary": "OpenAI introduced GPT-Live-1.",
+    "source_urls": [
+      "https://openai.com/index/introducing-gpt-live-1-2/"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Google introduces Gemini Helium",
+    "summary": "Google announced Gemini Helium, another new model in its Gemini family, days after unveiling Gemini Live Duplex 1 and Gemini Titanium.",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "UK tax agency was hacked and never told 8.5 million people",
+    "summary": "The Record reports that Britain's tax agency was hacked and did not tell the roughly 8.",
+    "source_urls": [
+      "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "New versions of CockroachDB will be closed source",
+    "summary": "Cockroach Labs says new versions of CockroachDB, a database used by many companies to run their apps, will no longer be open source.",
+    "source_urls": [
+      "https://www.cockroachlabs.com/blog/source-code-protection/"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "One small add-on makes Qwen4 code just as well with fewer words",
+    "summary": "A Hugging Face post introduces 'harness adapters' for Qwen4: a single LoRA adapter, a small add-on that tweaks an existing model without retraining it.",
+    "source_urls": [
+      "https://huggingface.co/blog/qwen4-harness-adapters"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Next-token prediction in 0.76 milliseconds on one CPU core",
+    "summary": "A new arXiv paper reports predicting the next token — the basic step every language model repeats to write text — in 0.",
+    "source_urls": [
+      "https://arxiv.org/abs/2612.28930"
     ]
   }
 ]
