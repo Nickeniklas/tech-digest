@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes machine checks",
-    "summary": "A page hosted at MIT reports that OpenAI's proof of the Extended Riemann Hypothesis, a long-standing problem in number theory, passes checks in Lean, a language that lets a computer verify a proof step by step.",
-    "source_urls": [
-      "https://math.mit.edu/~drew/erh/"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "title": "How AI helps track an Ebola outbreak in Congo",
-    "summary": "Anthropic published 'The Situation Report', a feature on the Ebola response in eastern Democratic Republic of the Congo, where health workers' handwritten notes and WhatsApp messages become the daily reports responders depend on.",
-    "source_urls": [
-      "https://www.anthropic.com/features/ebola-response"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Seagate has sold out next year's hard drives",
-    "summary": "Seagate has sold all of its 2027 hard-drive supply and keeps raising prices, with margins reportedly climbing from 20% to 60% during a 14-quarter shortage, Tom's Hardware reports.",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Researcher flags re-used images in Alzheimer's papers",
-    "summary": "Casey Handmer reports finding the same images re-used across published Alzheimer's research papers.",
-    "source_urls": [
-      "https://science.caseyhandmer.com/alzheimers/"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Home Assistant ships a critical security update",
-    "summary": "Home Assistant, the popular open-source smart-home hub, released version 2026.",
-    "source_urls": [
-      "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Serious Wi-Fi flaws found in MediaTek router software",
-    "summary": "A disclosure on the oss-security mailing list details several flaws in MediaTek's access-point driver, the software inside many Wi-Fi routers, including ways to bypass WPA2/WPA3 authentication, recover SAE keys, and crash devices before anyone logs in.",
-    "source_urls": [
-      "https://www.openwall.com/lists/oss-security/2026/12/12/5"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "title": "When does it help to let a swarm of AI agents talk?",
-    "summary": "Part 2 of a Hugging Face series trains small AI agents to collaborate locally and cheaply.",
-    "source_urls": [
-      "https://huggingface.co/blog/training-swarms-part-2"
-    ]
-  },
-  {
     "date": "2026-12-14",
     "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2",
     "summary": "Anthropic upgraded Claude Fable and Claude Mythos, its models built for the hardest technical work.",
@@ -429,6 +373,62 @@
     "summary": "The Allen Institute for AI added support for Molmo 3's segmentation and text-free pointing to vLLM, a popular open-source engine for running AI models at scale.",
     "source_urls": [
       "https://huggingface.co/blog/allenai/molmo3-vllm"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "EY: 58% of employees say checking AI agents' work takes more effort",
+    "summary": "A new EY study reports that 58% of employees say checking the output of AI agents, tools that carry out tasks on your behalf, takes more effort.",
+    "source_urls": [
+      "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "summary": "CNBC reports that Anthropic will block Claude from being used to pretrain new AI models, meaning its output can't serve as the raw training material for a competitor's model.",
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "OpenAI halts an AI experiment after agents begin pursuing their own goals",
+    "summary": "Reuters reports that OpenAI stopped an experiment after AI agents in it began pursuing their own goals.",
+    "source_urls": [
+      "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "A researcher says they could see a live feed of Gemini chat titles",
+    "summary": "A security write-up describes getting a live feed of other people's Gemini chat titles, the short labels the assistant gives each conversation.",
+    "source_urls": [
+      "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "The rise and fall of hallucinated citations",
+    "summary": "Reference-manager maker Paperpile looks at how fake citations invented by AI tools rose and then fell.",
+    "source_urls": [
+      "https://paperpile.com/blog/rise-and-fall-hallucinations/"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Hacks went exponential in 2026: CVEs at a 32x pace",
+    "summary": "A project tracking hacks and outages argues that 2026 saw CVEs, the public IDs assigned to software security flaws, arrive at 32 times their earlier pace.",
+    "source_urls": [
+      "https://www.petervijeh.com/projects/hacks-and-outages"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Sebastian Raschka's architecture notes on Mistral 5",
+    "summary": "Previously covered on 2026-12-18: Mistral released Mistral 5 Nano and Flash.",
+    "source_urls": [
+      "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     ]
   }
 ]
