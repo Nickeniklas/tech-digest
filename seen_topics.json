@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2",
-    "summary": "Anthropic upgraded Claude Fable and Claude Mythos, its models built for the hardest technical work.",
-    "source_urls": [
-      "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "title": "AI now writes the equivalent of the public internet every 15 days",
-    "summary": "A new analysis from sid.",
-    "source_urls": [
-      "https://www.sid.ai/research/llm-output-vs-human-text"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "title": "An AI agent cracked HDMI's copy protection using keys from 303 monitors",
-    "summary": "An AI agent broke HDCP 2.",
-    "source_urls": [
-      "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "title": "Developer says Claude models keep breaking rules written in 'skills'",
-    "summary": "A widely shared post argues that Anthropic's Opus and Sonnet models often ignore rules written into skills, the instruction packs that tell an AI assistant how to do a task your way.",
-    "source_urls": [
-      "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "title": "A free guide to civil court for people without a lawyer",
-    "summary": "Free Law Project launched a litigant portal that walks people through civil court when they show up without a lawyer.",
-    "source_urls": [
-      "https://free.law/justice-initiatives/litigant-portal/"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "title": "A timing leak in Dropbear SSH can expose private keys",
-    "summary": "CVE-2026-146431 describes a timing leak in Dropbear, a small SSH server common on routers and embedded devices.",
-    "source_urls": [
-      "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "title": "Deterministic BitTorrent hashes for open-weight models",
-    "summary": "A new packing spec from the pirateface project defines a fixed way to bundle open-weight AI model files so that anyone packing the same model gets the exact same BitTorrent infohash, the fingerprint that identifies a torrent.",
-    "source_urls": [
-      "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
-    ]
-  },
-  {
     "date": "2026-12-15",
     "title": "IBM researchers teach AI to check the rules you gave it",
     "summary": "IBM Research, writing on the Hugging Face blog, describes 'programmatic inference': the AI turns your request into a small program that checks things like word limits, item order, and whether totals match a table, then fixes its answer before you see it.",
@@ -429,6 +373,54 @@
     "summary": "Previously covered on 2026-12-18: Mistral released Mistral 5 Nano and Flash.",
     "source_urls": [
       "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+    "summary": "Anthropic released two new Claude models: Opus 5.",
+    "source_urls": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "4,000 fake AI agent 'skills' spread password-stealing malware",
+    "summary": "Security firm JFrog found about 4,000 malicious add-ons, called skills, on the skills.",
+    "source_urls": [
+      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "How Claude helps turn handwritten Ebola counts into reports",
+    "summary": "Anthropic published a feature on the Ebola response in the eastern Democratic Republic of the Congo, where health workers text daily notes about fevers, recoveries and deaths over WhatsApp.",
+    "source_urls": [
+      "https://www.anthropic.com/features/ebola-response"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Google's Antigravity coding agent comes to phones",
+    "summary": "Google brought Antigravity, its AI tool that writes and runs code for you, to Android and iOS.",
+    "source_urls": [
+      "https://antigravity.google/blog/antigravity-mobile/"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "OpenAI says GPT-Ada helped physicists on decades-old problems",
+    "summary": "OpenAI says its GPT-Ada model helped physicists make progress on problems that had been open for decades.",
+    "source_urls": [
+      "https://openai.com/index/gpt-ada-physics/"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Liquid AI makes its small LFM3 models up to 4.5x faster on laptops and phones",
+    "summary": "Liquid AI released DFlash2 'drafter' models for LFM3-1.",
+    "source_urls": [
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     ]
   }
 ]
