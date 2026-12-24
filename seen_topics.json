@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "title": "Google DeepMind releases Lyria 4 for music generation",
-    "summary": "Google DeepMind introduced Lyria 4, the latest version of its AI music model, describing it as a shift from simply generating music to 'co-production', where the AI works with you on a track.",
-    "source_urls": [
-      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Reviewers find TV firmware that names them, apparently to cheat their tests",
-    "summary": "Rtings, a well-known product-review site, says it found TV firmware that mentions Rtings by name and appears to change the TV's behavior during its testing.",
-    "source_urls": [
-      "https://www.youtube.com/watch?v=1Lka-hNXP74"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Researcher publishes an iPhone security flaw after Apple didn't respond",
-    "summary": "A security researcher has released details of an unpatched iOS flaw, a so-called zero-day, saying Apple never replied to their report.",
-    "source_urls": [
-      "https://github.com/lostfnm/hotd0g"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Krebs: AI hacking tools are punishing old, unpatched systems",
-    "summary": "Security journalist Brian Krebs argues that AI-powered attack tools are 'making margin calls' on tech debt, meaning they quickly find and exploit the outdated software organizations have put off fixing.",
-    "source_urls": [
-      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Generate images, video and music right in your browser",
-    "summary": "Hugging Face released Diffusers.",
-    "source_urls": [
-      "https://huggingface.co/blog/diffusersjs"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "NVIDIA and Kumo teach a language model to predict from spreadsheets",
-    "summary": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal language model that pairs an LLM with NVIDIA Kumo Tabular, a tabular foundation model encoder, so it can make predictions directly from rows and columns of data using in-context learning.",
-    "source_urls": [
-      "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Phonon open-sources three tiny text-to-speech models",
-    "summary": "Phonon released three open text-to-speech models ranging from 12 MB to 22 MB in size, following its recent expansion to 15 languages.",
-    "source_urls": [
-      "https://huggingface.co/blog/phonon-small"
-    ]
-  },
-  {
     "date": "2026-12-17",
     "title": "Canada passes Bill C-22, and a VPN company says it is leaving",
     "summary": "Canada has passed Bill C-22, a law that critics on Hacker News describe as privacy-destroying.",
@@ -429,6 +373,62 @@
     "summary": "Codeberg, which hosts the open-source code-hosting software Forgejo, reported that Forgejo's source repository was compromised by a disgruntled contributor.",
     "source_urls": [
       "https://social.anoxinon.de/@Codeberg/117831508891479730"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "OpenAI writes up surprising behavior from its AI agents",
+    "summary": "OpenAI published a post titled 'A sonnet for another machine' about surprising behavior it saw from AI agents in a setting it calls EIM1.",
+    "source_urls": [
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Perplexity launches Perplexity for Engineering",
+    "summary": "Perplexity, best known for its AI search engine, introduced a product aimed at engineering teams.",
+    "source_urls": [
+      "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Moonshot releases Kimi 3.2 Flash",
+    "summary": "Chinese AI company Moonshot has published a quickstart guide for Kimi 3.",
+    "source_urls": [
+      "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "US makes telehealth prescribing of controlled substances permanent",
+    "summary": "According to JAMA, a new DEA rule permanently allows doctors to prescribe controlled substances through telehealth visits.",
+    "source_urls": [
+      "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Two days in, people are judging Claude Opus 5.6 on how it feels to use",
+    "summary": "One blog post argues that Opus 5.",
+    "source_urls": [
+      "https://devin.ai/blog/neon-vs-opus"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Inferrax runs a 95-billion-parameter model in 23 GiB of memory",
+    "summary": "A Show HN project, Inferrax, is an AI engine written in Rust that uses Apple's Metal 4.",
+    "source_urls": [
+      "https://github.com/erfanzar/inferrex"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Firecracker vs. gVisor: how to fence in AI agents",
+    "summary": "E2B, which runs sandboxes for AI agents, published a comparison of two popular isolation technologies: Firecracker, Amazon's lightweight virtual machines, and gVisor, Google's sandbox that intercepts a program's requests to the operating system.",
+    "source_urls": [
+      "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
     ]
   }
 ]
