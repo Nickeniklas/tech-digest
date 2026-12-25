@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "title": "Canada passes Bill C-22, and a VPN company says it is leaving",
-    "summary": "Canada has passed Bill C-22, a law that critics on Hacker News describe as privacy-destroying.",
-    "source_urls": [
-      "https://windscribe.com/blog/windscribe-is-leaving-canada/"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Redis confirms a breach of customer database backups",
-    "summary": "Redis, a company whose database software powers many websites and apps, says attackers took 8.",
-    "source_urls": [
-      "https://redis.io/blog/security-incident-redis-development-systems-122026/"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Tapping 'Don't Allow' didn't stop an iPhone app from using the camera",
-    "summary": "A researcher found a flaw in iOS where an app could still use your camera after you refused it permission.",
-    "source_urls": [
-      "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Google adds Gemini Live Duplex 1 and Gemini Titanium",
-    "summary": "Google announced two new Gemini models: Gemini Live 1 and Live Duplex 1 for spoken conversation, and Gemini Titanium, aimed at cyber defense.",
-    "source_urls": [
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Allstate says AI tools attack it almost nonstop",
-    "summary": "Insurer Allstate posted a service update saying it has been attacked almost continuously by AI tools.",
-    "source_urls": [
-      "https://www.allstate.com/serviceupdate"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Hugging Face tokenizers reaches 1.0, up to 50x faster",
-    "summary": "Hugging Face released version 1.",
-    "source_urls": [
-      "https://huggingface.co/blog/tokenizers-v1-release"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "A busy day for server security patches",
-    "summary": "PgBouncer 1.",
-    "source_urls": [
-      "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
-    ]
-  },
-  {
     "date": "2026-12-18",
     "title": "Anthropic opens a catalog of AI-found biology leads, backed by $100 million in grants",
     "summary": "Anthropic's scientists have been working with Claude to search public scientific data for noteworthy patterns, producing tens of thousands of candidate discoveries in biology.",
@@ -429,6 +373,62 @@
     "summary": "E2B, which runs sandboxes for AI agents, published a comparison of two popular isolation technologies: Firecracker, Amazon's lightweight virtual machines, and gVisor, Google's sandbox that intercepts a program's requests to the operating system.",
     "source_urls": [
       "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "A three-month investigation into false alarms from the AI detector Pangram",
+    "summary": "An XDA Developers writer spent three months testing when Pangram, a popular tool that claims to spot AI-written text, wrongly flags human writing as AI.",
+    "source_urls": [
+      "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands",
+    "summary": "Reuters reports that a Dutch court has ordered Meta to halt sales of its smart glasses in the Netherlands.",
+    "source_urls": [
+      "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Nvidia says it will now be a frontier AI model company",
+    "summary": "Nvidia CEO Jensen Huang says the company, best known for the chips that train and run AI, will now also build frontier AI models, meaning the most capable kind.",
+    "source_urls": [
+      "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Researchers detail a zero-click attack on Apple's AirDrop",
+    "summary": "Security firm Calif published a full 'zero-click' attack chain against AirDrop, meaning a device could be compromised without its owner tapping anything.",
+    "source_urls": [
+      "https://calif.io/research/airdrop"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "A new test diagnoses four deadly diseases in an hour from a small blood sample",
+    "summary": "University of Notre Dame researchers describe a technology that can diagnose four deadly diseases within an hour, using only a small amount of blood.",
+    "source_urls": [
+      "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Phonon open-sources three tiny text-to-speech models, 12 MB to 22 MB",
+    "summary": "Three new open-source Phonon text-to-speech models, which turn written text into spoken audio, are now on Hugging Face.",
+    "source_urls": [
+      "https://huggingface.co/blog/phonon-small"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Diffusers.js makes images, video and music in your browser",
+    "summary": "Hugging Face introduced Diffusers.",
+    "source_urls": [
+      "https://huggingface.co/blog/diffusersjs"
     ]
   }
 ]
