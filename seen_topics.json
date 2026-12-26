@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "title": "Anthropic opens a catalog of AI-found biology leads, backed by $100 million in grants",
-    "summary": "Anthropic's scientists have been working with Claude to search public scientific data for noteworthy patterns, producing tens of thousands of candidate discoveries in biology.",
-    "source_urls": [
-      "https://www.anthropic.com/conjectures"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Mistral releases Mistral 5 Nano and Flash",
-    "summary": "French AI company Mistral has released two new models in its Mistral 5 family, Nano and Flash.",
-    "source_urls": [
-      "https://mistral.ai/news/mistral-5/"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "1Password's autofill leaked names, emails and partial card numbers",
-    "summary": "Security firm Terra Security reports that 1Password's autofill feature could leak your name, email address and part of your card number.",
-    "source_urls": [
-      "https://www.terra.security/blog/1leak-1password-autofill-leak"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Google Search reportedly asks you to log in after 30 results",
-    "summary": "Search Engine Roundtable reports that Google Search is now requiring people to sign in after viewing 30 results.",
-    "source_urls": [
-      "https://www.seroundtable.com/google-search-login-30-results-42783.html"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Gmail keeps 'Send as' for outside email accounts",
-    "summary": "Google says Gmail's 'Send as' feature for third-party accounts is staying, so you can keep sending mail from another address, such as a work or personal domain, from inside Gmail.",
-    "source_urls": [
-      "https://support.google.com/mail/answer/17101213?hl=en"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "NVIDIA teaches a small model when a coding agent can switch to a cheaper model",
-    "summary": "NVIDIA fine-tuned Nemotron 3.",
-    "source_urls": [
-      "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Researchers formally verify Signal's security down to machine code",
-    "summary": "A new paper on arXiv describes formally verifying Signal's security at the machine-code level, meaning the researchers used mathematical proof to check the compiled program the computer actually runs, not just the source code people write.",
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26424"
-    ]
-  },
-  {
     "date": "2026-12-19",
     "title": "Anthropic maps out scenarios for an AI-shaped economy",
     "summary": "Anthropic published 'Scenarios for our economic future', a piece that starts from an honest admission: nobody yet knows how AI will reshape the economy.",
@@ -429,6 +373,62 @@
     "summary": "Hugging Face introduced Diffusers.",
     "source_urls": [
       "https://huggingface.co/blog/diffusersjs"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "A backdoor on a NixOS laptop was disguised as an update service",
+    "summary": "A user on the NixOS community forum reports finding a backdoor on their laptop, hidden as a Nix update service.",
+    "source_urls": [
+      "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "An Anthropic employee says Opus 5.6 is overly cautious about rules",
+    "summary": "Previously covered on 2026-12-22: Anthropic launched Claude Opus 5.",
+    "source_urls": [
+      "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Freenet reaches version 1.0",
+    "summary": "Freenet, a long-running project for sharing and communicating online without relying on a central company or server, has released version 1.",
+    "source_urls": [
+      "https://freenet.org/about/news/freenet-1-0/"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Thin wires of a new material beat copper inside chips",
+    "summary": "ASM International reports that very thin wires made of niobium phosphide (NbP) outperform copper, the metal chips have used for decades to carry signals.",
+    "source_urls": [
+      "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Berkeley researchers on making AI tough enough for space",
+    "summary": "A new post from Berkeley's AI research lab looks at hardening neural networks, the technology behind modern AI, so they keep working in space.",
+    "source_urls": [
+      "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Hugging Face's tokenizers library hits v1.0.0",
+    "summary": "Hugging Face released version 1.",
+    "source_urls": [
+      "https://huggingface.co/blog/tokenizers-v1-release"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Tencent publishes Hy4.1 Flash",
+    "summary": "Tencent's Hunyuan AI team has published Hy4.",
+    "source_urls": [
+      "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
     ]
   }
 ]
