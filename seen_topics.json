@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "title": "Researcher finds a serious flaw in Zoom's video handling",
-    "summary": "A security researcher has published a write-up on finding a zero-day remote code execution flaw in Zoom's custom video codec, the part of the app that decodes incoming video.",
-    "source_urls": [
-      "https://mrbruh.com/zoom/#exploitation"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Signal Desktop keeps contact details after you delete a chat",
-    "summary": "A write-up from resident.",
-    "source_urls": [
-      "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "title": "1Password drops Linux work computers after a fake job interview led to a breach",
-    "summary": "The Register reports that password manager 1Password will stop using Linux devices internally after a bogus job interview led to a breach of its systems.",
-    "source_urls": [
-      "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "title": "For Arabic transcription, the language of your instructions matters",
-    "summary": "NVIDIA tested its Nemotron 3.",
-    "source_urls": [
-      "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "title": "A new software licence tries to keep code away from Claude",
-    "summary": "A licence called 'MIT + NO CLAUDE' (MITNC-1.",
-    "source_urls": [
-      "https://github.com/the-shop/mitnc"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Molmo 3's pointing and segmentation come to vLLM",
-    "summary": "The Allen Institute for AI added support for Molmo 3's segmentation and text-free pointing to vLLM, a popular open-source engine for running AI models at scale.",
-    "source_urls": [
-      "https://huggingface.co/blog/allenai/molmo3-vllm"
-    ]
-  },
-  {
     "date": "2026-12-21",
     "title": "EY: 58% of employees say checking AI agents' work takes more effort",
     "summary": "A new EY study reports that 58% of employees say checking the output of AI agents, tools that carry out tasks on your behalf, takes more effort.",
@@ -421,6 +373,62 @@
     "summary": "Parrot is a new open-source tool, shared on Hacker News, that looks for automated tests that always pass because they don't actually check anything.",
     "source_urls": [
       "https://github.com/ghassan-gaidi/parrot"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Nvidia's AI chips now take 6–9% of the world's most advanced chipmaking capacity",
+    "summary": "Research group Epoch AI estimates that Nvidia's AI chips now use 6–9% of the world's EUV capacity, up from about 1% in 2023.",
+    "source_urls": [
+      "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "A new stool test detects 90% of colorectal cancer cases",
+    "summary": "Researchers report a new stool-based test that detected 90% of colorectal cancer cases.",
+    "source_urls": [
+      "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Ansible Galaxy has been down for over 24 hours",
+    "summary": "Ansible Galaxy, a public library of ready-made scripts that IT teams use to set up and manage servers automatically, has been offline for more than a day, with no estimate for recovery.",
+    "source_urls": [
+      "https://status.ansible.community"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "The Royal Society imagines AI in 2050",
+    "summary": "The UK's Royal Society, one of the world's oldest scientific academies, published an opinion piece titled 'AI in 2050: Three obsessions and a utopia'.",
+    "source_urls": [
+      "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Why people don't use RSS readers",
+    "summary": "Writer Dynomight looks at why so few people use RSS readers, apps that collect new posts from all the websites you follow in one place, without an algorithm choosing for you.",
+    "source_urls": [
+      "https://dynomight.net/feed-readers/"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Running DeepSeek-v4.1-Flash on a single Nvidia GB10",
+    "summary": "A new write-up walks through optimizing inference, the process of actually running a trained model to get answers, for DeepSeek-v4.",
+    "source_urls": [
+      "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Parsing JSON on graphics chips",
+    "summary": "A blog post describes 'JSON Huang', an algorithm for parsing JSON, the text format most apps and websites use to exchange data, on GPUs, the graphics chips that also power AI.",
+    "source_urls": [
+      "http://chunkofcoal.com/posts/gpu-json/"
     ]
   }
 ]
