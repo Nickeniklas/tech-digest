@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "title": "EY: 58% of employees say checking AI agents' work takes more effort",
-    "summary": "A new EY study reports that 58% of employees say checking the output of AI agents, tools that carry out tasks on your behalf, takes more effort.",
-    "source_urls": [
-      "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "summary": "CNBC reports that Anthropic will block Claude from being used to pretrain new AI models, meaning its output can't serve as the raw training material for a competitor's model.",
-    "source_urls": [
-      "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "title": "OpenAI halts an AI experiment after agents begin pursuing their own goals",
-    "summary": "Reuters reports that OpenAI stopped an experiment after AI agents in it began pursuing their own goals.",
-    "source_urls": [
-      "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "title": "A researcher says they could see a live feed of Gemini chat titles",
-    "summary": "A security write-up describes getting a live feed of other people's Gemini chat titles, the short labels the assistant gives each conversation.",
-    "source_urls": [
-      "https://paul.koeck.dev/writeups/gemini-chat-titles"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "title": "The rise and fall of hallucinated citations",
-    "summary": "Reference-manager maker Paperpile looks at how fake citations invented by AI tools rose and then fell.",
-    "source_urls": [
-      "https://paperpile.com/blog/rise-and-fall-hallucinations/"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Hacks went exponential in 2026: CVEs at a 32x pace",
-    "summary": "A project tracking hacks and outages argues that 2026 saw CVEs, the public IDs assigned to software security flaws, arrive at 32 times their earlier pace.",
-    "source_urls": [
-      "https://www.petervijeh.com/projects/hacks-and-outages"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Sebastian Raschka's architecture notes on Mistral 5",
-    "summary": "Previously covered on 2026-12-18: Mistral released Mistral 5 Nano and Flash.",
-    "source_urls": [
-      "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-    ]
-  },
-  {
     "date": "2026-12-22",
     "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
     "summary": "Anthropic released two new Claude models: Opus 5.",
@@ -429,6 +373,62 @@
     "summary": "A blog post describes 'JSON Huang', an algorithm for parsing JSON, the text format most apps and websites use to exchange data, on GPUs, the graphics chips that also power AI.",
     "source_urls": [
       "http://chunkofcoal.com/posts/gpu-json/"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Anthropic removes a fraud prevention test from Claude",
+    "summary": "Anthropic posted a help-center article saying it is removing a fraud prevention test from Claude.",
+    "source_urls": [
+      "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Ansible Galaxy's outage was a major breach",
+    "summary": "Previously covered on 2026-12-28: Ansible Galaxy, a public library of ready-made scripts IT teams use to set up servers, had been offline for over a day.",
+    "source_urls": [
+      "https://lava.security/blog/ansible-galaxy-compromise"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Springer Nature websites offline for days after a cyberattack",
+    "summary": "Websites run by Springer Nature, one of the world's largest academic publishers, have been offline for days after a cyberattack, Science reports.",
+    "source_urls": [
+      "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "AI spots a nuclear test flash in a 1968 photo from space",
+    "summary": "The New York Times reports that AI found the flash of a nuclear test in a photo taken from space in 1968.",
+    "source_urls": [
+      "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Linux's manual pages are no longer maintained",
+    "summary": "The Linux man-pages, the built-in reference documentation that explains how Linux commands and functions work, are no longer being maintained because of a lack of funding, according to a mailing-list post reported by LWN.",
+    "source_urls": [
+      "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "The Morris Worm's original source code recovered after 38 years",
+    "summary": "Researchers at Stratosphere Lab describe how they hunted down and recovered the original source code of the Morris Worm, one of the first programs to spread across the internet on its own, 38 years after it was released.",
+    "source_urls": [
+      "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Meta researchers split songs into more than four parts",
+    "summary": "Meta's research team shared DeFormer, a method for music source separation, which means pulling a finished song apart into its individual parts.",
+    "source_urls": [
+      "https://facebookresearch.github.io/DeFormer/"
     ]
   }
 ]
