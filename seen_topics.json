@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-    "summary": "Anthropic released two new Claude models: Opus 5.",
-    "source_urls": [
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "title": "4,000 fake AI agent 'skills' spread password-stealing malware",
-    "summary": "Security firm JFrog found about 4,000 malicious add-ons, called skills, on the skills.",
-    "source_urls": [
-      "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "title": "How Claude helps turn handwritten Ebola counts into reports",
-    "summary": "Anthropic published a feature on the Ebola response in the eastern Democratic Republic of the Congo, where health workers text daily notes about fevers, recoveries and deaths over WhatsApp.",
-    "source_urls": [
-      "https://www.anthropic.com/features/ebola-response"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Google's Antigravity coding agent comes to phones",
-    "summary": "Google brought Antigravity, its AI tool that writes and runs code for you, to Android and iOS.",
-    "source_urls": [
-      "https://antigravity.google/blog/antigravity-mobile/"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "title": "OpenAI says GPT-Ada helped physicists on decades-old problems",
-    "summary": "OpenAI says its GPT-Ada model helped physicists make progress on problems that had been open for decades.",
-    "source_urls": [
-      "https://openai.com/index/gpt-ada-physics/"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Liquid AI makes its small LFM3 models up to 4.5x faster on laptops and phones",
-    "summary": "Liquid AI released DFlash2 'drafter' models for LFM3-1.",
-    "source_urls": [
-      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-    ]
-  },
-  {
     "date": "2026-12-23",
     "title": "New York's governor vetoes a bill critics called a threat to the open web",
     "summary": "New York Governor Kathy Hochul vetoed a bill that the Electronic Frontier Foundation (EFF), a digital-rights group, had warned was a threat to the open web.",
@@ -429,6 +381,62 @@
     "summary": "Meta's research team shared DeFormer, a method for music source separation, which means pulling a finished song apart into its individual parts.",
     "source_urls": [
       "https://facebookresearch.github.io/DeFormer/"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Spotify's biggest AI artists lost 68% of their listeners in six months",
+    "summary": "The biggest AI music acts on Spotify have lost 68% of their listeners over the past six months, according to a December analysis by the site Soulless Music.",
+    "source_urls": [
+      "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Google discloses data taken out of a testing environment",
+    "summary": "Google published a safety and security post titled 'Unauthorized exfiltration from a testing environment'.",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Researcher disputes Troomi's security claims for kids",
+    "summary": "A security write-up on Pentester.",
+    "source_urls": [
+      "https://pentester.ca/blog/troomi"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "A £6 sensor can detect people through a closed door",
+    "summary": "Blogger Terence Eden reviewed a £6 motion sensor that uses radar and can detect people through a closed door.",
+    "source_urls": [
+      "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "1,700 rave tapes land on the Internet Archive",
+    "summary": "A collection of 1,700 rave tapes has been uploaded to the Internet Archive, the free online library, Boing Boing reports.",
+    "source_urls": [
+      "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "A 26-year-old Linux bug gives attackers full control without a password",
+    "summary": "Researchers at Wakefield describe a 26-year-old bug in glibc, the core code library most Linux programs rely on, that lets someone who already has access to a machine become root, its all-powerful administrator, without a password.",
+    "source_urls": [
+      "https://wakefield.co/research/glibc-local-privilege-escalation"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Marlin-4B: a 2.6 GB model that claims to beat much larger rivals",
+    "summary": "A new project on GitHub, Marlin-4B, is an AI model that takes up 2.",
+    "source_urls": [
+      "https://github.com/simeronAI/marlin"
     ]
   }
 ]
