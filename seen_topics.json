@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "title": "New York's governor vetoes a bill critics called a threat to the open web",
-    "summary": "New York Governor Kathy Hochul vetoed a bill that the Electronic Frontier Foundation (EFF), a digital-rights group, had warned was a threat to the open web.",
-    "source_urls": [
-      "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "title": "OpenRouter introduces 'Verified ZDR'",
-    "summary": "OpenRouter, a service that lets you reach many AI models through one account, announced 'Verified ZDR'.",
-    "source_urls": [
-      "https://openrouter.ai/blog/announcements/verified-zdr/"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Mistral Discovery aims to put frontier AI in scientists' hands",
-    "summary": "French AI company Mistral announced Mistral Discovery, which it describes as bringing frontier AI to scientists.",
-    "source_urls": [
-      "https://mistral.ai/news/mistral-discovery/"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Mistral adds a pricier 'Max' tier",
-    "summary": "Mistral is launching a new Max tier that includes $1.",
-    "source_urls": [
-      "https://mistral.ai/pricing/"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "title": "OpenAI updates its approach to 'safety cases'",
-    "summary": "OpenAI published an update on how it builds safety cases, structured arguments that a model is safe enough to release.",
-    "source_urls": [
-      "https://openai.com/index/openai-safety-cases-update/"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Controlling a small robot with plain-language prompts, in simulation and on a Jetson board",
-    "summary": "NVIDIA's Isaac Sim robot simulator now supports Microduck's native APIs, so developers can build and test robot apps in simulation first.",
-    "source_urls": [
-      "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Forgejo's source repository compromised by a disgruntled contributor",
-    "summary": "Codeberg, which hosts the open-source code-hosting software Forgejo, reported that Forgejo's source repository was compromised by a disgruntled contributor.",
-    "source_urls": [
-      "https://social.anoxinon.de/@Codeberg/117831508891479730"
-    ]
-  },
-  {
     "date": "2026-12-24",
     "title": "OpenAI writes up surprising behavior from its AI agents",
     "summary": "OpenAI published a post titled 'A sonnet for another machine' about surprising behavior it saw from AI agents in a setting it calls EIM1.",
@@ -437,6 +381,62 @@
     "summary": "A new project on GitHub, Marlin-4B, is an AI model that takes up 2.",
     "source_urls": [
       "https://github.com/simeronAI/marlin"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "SpaceX used Anthropic's AI to train Grok, the New York Times reports",
+    "summary": "SpaceX used AI from Anthropic, the company behind Claude, to help train Grok, its own competing chatbot, according to the New York Times.",
+    "source_urls": [
+      "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "A card skimmer hid inside an invisible one-pixel image",
+    "summary": "Security researcher Scott Helme posted about a card skimmer, code that steals payment details, hidden in a website icon as an invisible one-pixel image.",
+    "source_urls": [
+      "https://twitter.com/Scott_Helme/status/2138230239595503641"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "The Ladybird browser arrives on Windows",
+    "summary": "Ladybird, a web browser built from scratch instead of on Google's Chrome technology, now has an early test version for Windows.",
+    "source_urls": [
+      "https://ladybird.org/posts/windows-alpha/"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "IBM ends US visa sponsorship for most consulting jobs",
+    "summary": "IBM is ending US visa sponsorship for most positions in its consulting division, Law Commentary reports.",
+    "source_urls": [
+      "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "A visual guide to how AI chatbots work",
+    "summary": "A new illustrated guide by Jonathan Huang sets out to explain large language models, the technology behind tools like ChatGPT and Claude, in an intuitive way.",
+    "source_urls": [
+      "https://www.jonathanlhuang.com/llms/"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Liquid AI makes its small models up to 4.5x faster on laptops and phones",
+    "summary": "Liquid AI released two 'drafter' models for its LFM3 family: one for the text model LFM3-1.",
+    "source_urls": [
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Nvidia shows a small robot you can direct with a prompt",
+    "summary": "Nvidia's robot simulator, Isaac Sim, now supports the native controls of a robot called Microduck, so you can build and test its apps in a virtual world first.",
+    "source_urls": [
+      "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
     ]
   }
 ]
