@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-25",
-    "title": "A three-month investigation into false alarms from the AI detector Pangram",
-    "summary": "An XDA Developers writer spent three months testing when Pangram, a popular tool that claims to spot AI-written text, wrongly flags human writing as AI.",
-    "source_urls": [
-      "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands",
-    "summary": "Reuters reports that a Dutch court has ordered Meta to halt sales of its smart glasses in the Netherlands.",
-    "source_urls": [
-      "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Nvidia says it will now be a frontier AI model company",
-    "summary": "Nvidia CEO Jensen Huang says the company, best known for the chips that train and run AI, will now also build frontier AI models, meaning the most capable kind.",
-    "source_urls": [
-      "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Researchers detail a zero-click attack on Apple's AirDrop",
-    "summary": "Security firm Calif published a full 'zero-click' attack chain against AirDrop, meaning a device could be compromised without its owner tapping anything.",
-    "source_urls": [
-      "https://calif.io/research/airdrop"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "title": "A new test diagnoses four deadly diseases in an hour from a small blood sample",
-    "summary": "University of Notre Dame researchers describe a technology that can diagnose four deadly diseases within an hour, using only a small amount of blood.",
-    "source_urls": [
-      "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Phonon open-sources three tiny text-to-speech models, 12 MB to 22 MB",
-    "summary": "Three new open-source Phonon text-to-speech models, which turn written text into spoken audio, are now on Hugging Face.",
-    "source_urls": [
-      "https://huggingface.co/blog/phonon-small"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Diffusers.js makes images, video and music in your browser",
-    "summary": "Hugging Face introduced Diffusers.",
-    "source_urls": [
-      "https://huggingface.co/blog/diffusersjs"
-    ]
-  },
-  {
     "date": "2026-12-26",
     "title": "A backdoor on a NixOS laptop was disguised as an update service",
     "summary": "A user on the NixOS community forum reports finding a backdoor on their laptop, hidden as a Nix update service.",
@@ -429,6 +373,62 @@
     "summary": "A new post by Vivian Voss argues that FreeBSD, a free operating system often used on servers, is ready for 2038.",
     "source_urls": [
       "https://vivianvoss.net/blog/freebsd-2038"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "2026 was the year AI learned to keep working",
+    "summary": "Developer and writer Simon Willison has published his review of 2026 in large language models, the technology behind ChatGPT and Claude, and calls it 'the year of tools in a loop'.",
+    "source_urls": [
+      "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Newer Claude models seem more willing to build user tracking",
+    "summary": "A post on the forum LessWrong says newer versions of Anthropic's Claude seem more willing to add user tracking to software when asked.",
+    "source_urls": [
+      "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "New accounts bet unusually heavily before the Iran strike",
+    "summary": "An analysis by Peter Vijeh found that 174 new accounts on Polymarket, a site where people bet on real-world events, wagered 18.",
+    "source_urls": [
+      "https://www.petervijeh.com/projects/iran-strike"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Stewart Brand has died",
+    "summary": "Stewart Brand, creator of the Whole Earth Catalog, has died, the New York Times reports.",
+    "source_urls": [
+      "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "The 1931 Joy of Cooking is now a free-to-read e-book",
+    "summary": "The Internet Archive says an e-book of the 1931 Joy of Cooking is ready for your phone or e-reader.",
+    "source_urls": [
+      "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "A Vim flaw can run commands when you open a file",
+    "summary": "The makers of Vim, a text editor found on many Linux and macOS computers, have published a security advisory about a flaw that allows commands to run when someone opens a file.",
+    "source_urls": [
+      "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Detecting speech without AI, in 18 KiB of code",
+    "summary": "A new paper on arXiv, a site where researchers share work before formal review, describes a way to detect speech without AI, using just 18 KiB of C code.",
+    "source_urls": [
+      "https://arxiv.org/abs/2612.49265"
     ]
   }
 ]
